@@ -116,7 +116,17 @@ h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 2
 .faq p{margin:0 0 18px;color:var(--text2);max-width:70ch}
 .final{text-align:center;padding-bottom:16px}
 .final .get{justify-content:center;margin-top:0}
+.get .free{display:inline-flex;align-items:center;border:1px solid var(--amber);border-radius:4px;padding:13px 18px;color:var(--amber);font-weight:700;font-size:17px;text-decoration:none}
+.get .free:hover{background:color-mix(in srgb,var(--amber) 12%,transparent)}
+.apps .free{color:var(--amber);text-decoration-color:var(--amber)}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.apps li{display:flex;gap:16px;align-items:flex-start;background:var(--unlit);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.apps img{width:56px;height:56px;border-radius:12px;flex:none;background:var(--hi)}
+.apps b{display:block;color:var(--hot);font-size:20px;line-height:1.2}
+.apps p{margin:4px 0 10px;color:var(--text2);font-size:16px}
+.apps .links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16px}
 @media (max-width:900px){
+  .apps{grid-template-columns:1fr}
   .band{padding-top:56px}
   .steps{grid-template-columns:1fr}
   .who{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -142,6 +152,7 @@ h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 2
   .hint{display:none}
   .buy{padding:13px 18px;font-size:18px}
   .soon{padding:12px 14px;font-size:15px}
+  .get .free{padding:12px 14px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -156,6 +167,7 @@ h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 2
 <div class="walls"><div class="wall"><div class="row" style="--c:#FF5A36;--spill:rgba(255,90,54,.5)"><div class="rowname"><i></i><span>作る</span></div><button class="pad" type="button" data-f="0" data-s="0" aria-pressed="true" aria-controls="screen">マスを押してビート、ベース、コード、メロディを作成</button><button class="pad" type="button" data-f="3" data-s="0" aria-pressed="false" aria-controls="screen">口で刻んだビートをドラムパターンに変換</button></div><div class="row" style="--c:#19D3C5;--spill:rgba(25,211,197,.5)"><div class="rowname"><i></i><span>自分の音</span></div><button class="pad" type="button" data-f="2" data-s="2" aria-pressed="false" aria-controls="screen">どんな音も録音して、パッドや鍵盤で楽器のように演奏</button><button class="pad" type="button" data-f="1" data-s="2" aria-pressed="false" aria-controls="screen">パッド・鍵盤・キーボードの演奏をリズムに合わせて録音</button></div><div class="row" style="--c:#9B6BFF;--spill:rgba(155,107,255,.5)"><div class="rowname"><i></i><span>楽器</span></div><button class="pad" type="button" data-f="6" data-s="5" aria-pressed="false" aria-controls="screen">録音したグランドピアノからマリンバ、ブラス、合唱まで楽器14種</button><button class="pad" type="button" data-f="4" data-s="3" aria-pressed="false" aria-controls="screen">音セット12種、パートA⁠～⁠D、最大4小節</button></div><div class="row" style="--c:#FFB627;--spill:rgba(255,182,39,.5)"><div class="rowname"><i></i><span>残す</span></div><button class="pad" type="button" data-f="5" data-s="4" aria-pressed="false" aria-controls="screen">M4A・FLAC・WAVで保存、曲のソースを共有</button><button class="pad" type="button" data-f="7" data-s="1" aria-pressed="false" aria-controls="screen">完全オフライン。アカウント、広告、アプリ内課金なし</button></div></div>
 <p class="hint">パッドを押すとアプリの画面が変わります</p></div>
 <div class="gets"><div class="get"><a class="buy" href="https://apps.microsoft.com/detail/9NJWJKKV7HK5"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg><span>Microsoft Store で入手</span></a>
+<a class="free" href="https://go.microsoft.com/fwlink/?LinkId=532540&mstoken=JGC7T-VKKX4-VFP2C-CX4YR-MF22Z">無料コード（先着順）</a>
 <span class="soon"><b>Google Play</b><span>近日公開</span></span></div>
 <ul class="facts"><li>買い切り。広告・アカウントなし</li><li>オフラインで動作</li><li>Windows（x64、ARM64）。Android は近日公開</li></ul></div>
 <figure class="screen" id="screen" style="--spill:rgba(255,90,54,.5)">
@@ -167,7 +179,9 @@ h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 2
 <section class="band" aria-labelledby="h-who"><h2 id="h-who">こんな人に</h2><ul class="cards who"><li style="--c:#FF5A36"><b>音楽がはじめての人</b><p>理論も事前の勉強もいりません。どこを押してもなじみます。</p></li><li style="--c:#19D3C5"><b>子どもと家族</b><p>押して、聴いて、笑う。広告もアプリ内課金もありません。</p></li><li style="--c:#9B6BFF"><b>教室</b><p>オフラインで動作。アカウント不要、データ収集なし。</p></li><li style="--c:#FFB627"><b>ビートボクサー</b><p>口で刻んだビートをドラムパターンにして曲を重ねられます。</p></li></ul></section>
 <section class="band faq" aria-labelledby="h-faq"><h2 id="h-faq">よくある質問</h2><details><summary>音楽の知識は必要ですか？</summary><p>いいえ。どこを押してもメロディがなじむので、すぐに曲作りを始められます。</p></details><details><summary>インターネットは必要ですか？</summary><p>いいえ。完全にオフラインで動作し、インターネットには接続しません。</p></details><details><summary>広告、アカウント、アプリ内課金はありますか？</summary><p>ありません。Microsoft Storeで一度買えばそれだけです。</p></details><details><summary>どの機種で使えますか？</summary><p>x64またはARM64のWindows PCで使えます。タッチ、マウス、キーボードに対応。Androidは近日公開です。</p></details><details><summary>録音した音はどうなりますか？</summary><p>端末の中だけに残り、アップロードはしません。共有を押したときだけ外に出ます。詳しくは<a href="../privacy/?lang=ja">プライバシーポリシー</a>をご覧ください。</p></details><details><summary>何を保存できますか？</summary><p>完成した曲をM4A・FLAC・WAVで、もう一度開いたり共有したりできる曲のソース（.loopmix）も保存できます。</p></details><details><summary>サポートはどこですか？</summary><p><a href="https://github.com/namer-kimhyojin/loop-mixer/issues">GitHub</a>でissueを作成してください。すべて読んでいます。</p></details></section>
 <section class="band final" aria-labelledby="h-cta"><h2 id="h-cta">今日、最初のループを作ろう</h2><div class="get"><a class="buy" href="https://apps.microsoft.com/detail/9NJWJKKV7HK5"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg><span>Microsoft Store で入手</span></a>
+<a class="free" href="https://go.microsoft.com/fwlink/?LinkId=532540&mstoken=JGC7T-VKKX4-VFP2C-CX4YR-MF22Z">無料コード（先着順）</a>
 <span class="soon"><b>Google Play</b><span>近日公開</span></span></div></section>
+<section class="band" aria-labelledby="h-more"><h2 id="h-more">同じ開発者のアプリ</h2><ul class="apps"><li><img src="https://namer-kimhyojin.github.io/DARK-CALENDAR/assets/air-calendar-feather.webp" width="56" height="56" alt="" loading="lazy"><div><b>Air Calendar</b><p>好きな場所に置けるWindowsデスクトップカレンダー</p><span class="links"><a href="https://namer-kimhyojin.github.io/DARK-CALENDAR/">ウェブサイト</a><a href="https://apps.microsoft.com/detail/9MXQ08RF22K8">Microsoft Store</a><a class="free" href="https://go.microsoft.com/fwlink/?LinkId=532540&mstoken=WDPX6-Q26HH-7TY7C-DTTG2-FCR9Z">無料コード（先着順）</a></span></div></li><li><img src="https://namer-kimhyojin.github.io/screen-pet/assets/icon.png" width="56" height="56" alt="" loading="lazy"><div><b>Screen Pet</b><p>ウィンドウやアイコンの上を歩くデスクトップの小さな友だち</p><span class="links"><a href="https://namer-kimhyojin.github.io/screen-pet/">ウェブサイト</a><a href="https://apps.microsoft.com/detail/9N560J0PX283">Microsoft Store</a><a class="free" href="https://go.microsoft.com/fwlink/?LinkId=532540&mstoken=HH4PT-VFTJH-3TDVF-9W6GY-VYJHZ">無料コード（先着順）</a></span></div></li><li><img src="https://namer-kimhyojin.github.io/screen-oddity/img/icon.png" width="56" height="56" alt="" loading="lazy"><div><b>Screen Oddity</b><p>席を外している間に画面を溶かしたり割ったりするスクリーンセーバー</p><span class="links"><a href="https://namer-kimhyojin.github.io/screen-oddity/">ウェブサイト</a><a href="https://apps.microsoft.com/detail/9NXHNC1T0S8J">Microsoft Store</a><a class="free" href="https://go.microsoft.com/fwlink/?LinkId=532540&mstoken=H26QH-6XYMY-CV7PF-R37WH-FGQ6Z">無料コード（先着順）</a></span></div></li></ul></section>
 </main>
 <footer><a href="../privacy/?lang=ja">プライバシー</a><a href="../licenses/?lang=ja">ライセンス</a><a href="https://github.com/namer-kimhyojin/loop-mixer/issues">サポート</a><span>© 2026 Loop Mixer</span></footer>
 <script>

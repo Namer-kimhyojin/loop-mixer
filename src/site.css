@@ -83,7 +83,17 @@ h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 2
 .faq p{margin:0 0 18px;color:var(--text2);max-width:70ch}
 .final{text-align:center;padding-bottom:16px}
 .final .get{justify-content:center;margin-top:0}
+.get .free{display:inline-flex;align-items:center;border:1px solid var(--amber);border-radius:4px;padding:13px 18px;color:var(--amber);font-weight:700;font-size:17px;text-decoration:none}
+.get .free:hover{background:color-mix(in srgb,var(--amber) 12%,transparent)}
+.apps .free{color:var(--amber);text-decoration-color:var(--amber)}
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.apps li{display:flex;gap:16px;align-items:flex-start;background:var(--unlit);border:1px solid var(--line);border-radius:4px;padding:18px 20px}
+.apps img{width:56px;height:56px;border-radius:12px;flex:none;background:var(--hi)}
+.apps b{display:block;color:var(--hot);font-size:20px;line-height:1.2}
+.apps p{margin:4px 0 10px;color:var(--text2);font-size:16px}
+.apps .links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16px}
 @media (max-width:900px){
+  .apps{grid-template-columns:1fr}
   .band{padding-top:56px}
   .steps{grid-template-columns:1fr}
   .who{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -109,5 +119,6 @@ h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 2
   .hint{display:none}
   .buy{padding:13px 18px;font-size:18px}
   .soon{padding:12px 14px;font-size:15px}
+  .get .free{padding:12px 14px;font-size:15px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -109,7 +109,15 @@
    ]
   ],
   "faq_privacy": "privacy policy",
-  "cta": "Make your first loop today"
+  "cta": "Make your first loop today",
+  "more_t": "More apps from the same maker",
+  "more_site": "Website",
+  "more_apps": [
+   "A Windows desktop calendar you can place anywhere",
+   "Little friends that walk along your windows and icons",
+   "A screensaver that melts, shatters and floods the screen you left"
+  ],
+  "free_code": "Free code (while it lasts)"
  },
  "ko": {
   "title": "Loop Mixer - 누구나 만드는 루프 믹서",
@@ -221,7 +229,15 @@
    ]
   ],
   "faq_privacy": "개인정보 처리방침",
-  "cta": "오늘 첫 루프를 만들어 보세요"
+  "cta": "오늘 첫 루프를 만들어 보세요",
+  "more_t": "같은 개발자의 다른 앱",
+  "more_site": "홈페이지",
+  "more_apps": [
+   "원하는 자리에 놓는 Windows 바탕화면 달력",
+   "창과 아이콘 위를 걸어 다니는 바탕화면의 작은 친구들",
+   "자리를 비운 사이 화면을 녹이고 깨뜨리는 화면 보호기"
+  ],
+  "free_code": "무료 코드 (선착순)"
  },
  "ja": {
   "title": "Loop Mixer - 誰でも作れるループミキサー",
@@ -333,7 +349,15 @@
    ]
   ],
   "faq_privacy": "プライバシーポリシー",
-  "cta": "今日、最初のループを作ろう"
+  "cta": "今日、最初のループを作ろう",
+  "more_t": "同じ開発者のアプリ",
+  "more_site": "ウェブサイト",
+  "more_apps": [
+   "好きな場所に置けるWindowsデスクトップカレンダー",
+   "ウィンドウやアイコンの上を歩くデスクトップの小さな友だち",
+   "席を外している間に画面を溶かしたり割ったりするスクリーンセーバー"
+  ],
+  "free_code": "無料コード（先着順）"
  },
  "zh-Hans": {
   "title": "Loop Mixer - 人人都能玩的循环混音器",
@@ -445,7 +469,15 @@
    ]
   ],
   "faq_privacy": "隐私政策",
-  "cta": "今天就做出你的第一个循环"
+  "cta": "今天就做出你的第一个循环",
+  "more_t": "同一开发者的其他应用",
+  "more_site": "官网",
+  "more_apps": [
+   "可以放在任意位置的 Windows 桌面日历",
+   "在窗口和图标上走来走去的桌面小伙伴",
+   "趁你离开时让屏幕融化、碎裂、被水淹没的屏幕保护程序"
+  ],
+  "free_code": "免费兑换码（先到先得）"
  },
  "de": {
   "title": "Loop Mixer - Das Musik-Spielzeug zum Mitmachen",
@@ -557,7 +589,15 @@
    ]
   ],
   "faq_privacy": "Datenschutzerklärung",
-  "cta": "Bau heute deinen ersten Loop"
+  "cta": "Bau heute deinen ersten Loop",
+  "more_t": "Weitere Apps vom selben Entwickler",
+  "more_site": "Website",
+  "more_apps": [
+   "Ein Windows-Desktopkalender, genau dort, wo du ihn willst",
+   "Kleine Freunde, die über deine Fenster und Symbole laufen",
+   "Ein Bildschirmschoner, der deinen Bildschirm schmelzen, zerspringen und überfluten lässt"
+  ],
+  "free_code": "Gratis-Code (solange verfügbar)"
  },
  "fr": {
   "title": "Loop Mixer - Le jouet musical pour tous",
@@ -669,7 +709,15 @@
    ]
   ],
   "faq_privacy": "politique de confidentialité",
-  "cta": "Créez votre première boucle aujourd'hui"
+  "cta": "Créez votre première boucle aujourd'hui",
+  "more_t": "Autres apps du même développeur",
+  "more_site": "Site web",
+  "more_apps": [
+   "Un calendrier de bureau Windows à placer où vous voulez",
+   "De petits compagnons qui se promènent sur vos fenêtres et icônes",
+   "Un écran de veille qui fait fondre, éclater et inonder l'écran laissé ouvert"
+  ],
+  "free_code": "Code gratuit (premiers arrivés)"
  },
  "es": {
   "title": "Loop Mixer - El juguete musical para todos",
@@ -781,7 +829,15 @@
    ]
   ],
   "faq_privacy": "política de privacidad",
-  "cta": "Haz tu primer loop hoy"
+  "cta": "Haz tu primer loop hoy",
+  "more_t": "Más apps del mismo desarrollador",
+  "more_site": "Sitio web",
+  "more_apps": [
+   "Un calendario de escritorio para Windows, donde tú quieras",
+   "Pequeños amigos que caminan sobre tus ventanas e iconos",
+   "Un protector de pantalla que derrite, rompe e inunda la pantalla que dejaste"
+  ],
+  "free_code": "Código gratis (hasta agotarse)"
  },
  "pt-BR": {
   "title": "Loop Mixer - O brinquedo musical para todos",
@@ -893,6 +949,14 @@
    ]
   ],
   "faq_privacy": "política de privacidade",
-  "cta": "Faça seu primeiro loop hoje"
+  "cta": "Faça seu primeiro loop hoje",
+  "more_t": "Mais apps do mesmo desenvolvedor",
+  "more_site": "Site",
+  "more_apps": [
+   "Um calendário de área de trabalho do Windows, onde você quiser",
+   "Amiguinhos que andam sobre suas janelas e ícones",
+   "Um protetor de tela que derrete, quebra e inunda a tela que você deixou"
+  ],
+  "free_code": "Código grátis (enquanto durar)"
  }
 }

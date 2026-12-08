@@ -30,6 +30,18 @@ WHO_COLORS = ["#FF5A36", "#19D3C5", "#9B6BFF", "#FFB627"]
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="#FF5A36"/>'
         '<rect x="6" y="14" width="20" height="6" rx="2" fill="#19D3C5"/><rect x="9" y="8" width="14" height="5" rx="2" fill="#9B6BFF"/>'
         '<rect x="12" y="3" width="8" height="4" rx="1" fill="#FFB627"/></svg>')
+# Microsoft Store promo redemption links (public on purpose: first come, first served)
+PROMO = "https://go.microsoft.com/fwlink/?LinkId=532540&mstoken="
+LOOP_CODE = "JGC7T-VKKX4-VFP2C-CX4YR-MF22Z"
+# Other apps by the same developer: (name, website, Microsoft Store id, icon, promo code)
+OTHER_APPS = [
+    ("Air Calendar", "https://namer-kimhyojin.github.io/DARK-CALENDAR/", "9MXQ08RF22K8", "WDPX6-Q26HH-7TY7C-DTTG2-FCR9Z",
+     "https://namer-kimhyojin.github.io/DARK-CALENDAR/assets/air-calendar-feather.webp"),
+    ("Screen Pet", "https://namer-kimhyojin.github.io/screen-pet/", "9N560J0PX283", "HH4PT-VFTJH-3TDVF-9W6GY-VYJHZ",
+     "https://namer-kimhyojin.github.io/screen-pet/assets/icon.png"),
+    ("Screen Oddity", "https://namer-kimhyojin.github.io/screen-oddity/", "9NXHNC1T0S8J", "H26QH-6XYMY-CV7PF-R37WH-FGQ6Z",
+     "https://namer-kimhyojin.github.io/screen-oddity/img/icon.png"),
+]
 WIN = ('<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/>'
        '<rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/>'
        '<rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg>')
@@ -43,6 +55,7 @@ def url(lang):
 
 def get_buttons(d):
     return (f'<div class="get"><a class="buy" href="{STORE}">{WIN}<span>{e(d["store"])}</span></a>\n'
+            f'<a class="free" href="{PROMO}{LOOP_CODE}">{e(d["free_code"])}</a>\n'
             f'<span class="soon"><b>{e(d["play"])}</b><span>{e(d["soon"])}</span></span></div>')
 
 
@@ -70,6 +83,10 @@ def page(lang, d, css):
              "github": f'<a href="{GITHUB}">GitHub</a>'}
     faq = "".join(f'<details><summary>{e(qq)}</summary><p>{e(a).replace("{privacy}", links["privacy"]).replace("{github}", links["github"])}</p></details>'
                   for qq, a in d["faq"])
+    apps = "".join(
+        f'<li><img src="{icon}" width="56" height="56" alt="" loading="lazy"><div><b>{name}</b><p>{e(desc)}</p>'
+        f'<span class="links"><a href="{site}">{e(d["more_site"])}</a><a href="https://apps.microsoft.com/detail/{sid}">Microsoft Store</a><a class="free" href="{PROMO}{code}">{e(d["free_code"])}</a></span></div></li>'
+        for (name, site, sid, code, icon), desc in zip(OTHER_APPS, d["more_apps"]))
     facts = "".join(f"<li>{e(x)}</li>" for x in d["facts"])
     opts = "".join(f'<option value="{l}"{" selected" if l == lang else ""}>{NAMES[l]}</option>' for l in LANGS)
     js_data = json.dumps({"caps": d["caps"], "padcap": d["padcap"]}, ensure_ascii=False)
@@ -129,6 +146,7 @@ if(t&&t!=='en'&&L.indexOf(t)>=0)location.replace(t+'/'+location.hash)}}catch(x){
 <section class="band" aria-labelledby="h-who"><h2 id="h-who">{e(d["who_t"])}</h2><ul class="cards who">{who}</ul></section>
 <section class="band faq" aria-labelledby="h-faq"><h2 id="h-faq">{e(d["faq_t"])}</h2>{faq}</section>
 <section class="band final" aria-labelledby="h-cta"><h2 id="h-cta">{e(d["cta"])}</h2>{get_buttons(d)}</section>
+<section class="band" aria-labelledby="h-more"><h2 id="h-more">{e(d["more_t"])}</h2><ul class="apps">{apps}</ul></section>
 </main>
 <footer><a href="{up}privacy/{q}">{e(d["privacy"])}</a><a href="{up}licenses/{q}">{e(d["licences"])}</a><a href="{GITHUB}">{e(d["support"])}</a><span>© 2026 Loop Mixer</span></footer>
 <script>
