@@ -118,7 +118,40 @@
    "A screensaver that melts, shatters and floods the screen you left"
   ],
   "free_code": "Free code (while it lasts)",
-  "press": "Press"
+  "press": "Press",
+  "listen_t": "Songs made in Loop Mixer",
+  "listen_sub": "Demo songs from three of the 12 sound sets. Press play and listen.",
+  "play_l": "Play",
+  "pause_l": "Pause",
+  "hero_listen": "Listen to a demo song",
+  "gallery_t": "Look inside",
+  "inside_t": "What's inside",
+  "inside": [
+   [
+    "Step",
+    "build by tapping cells. \"Fill for me\" and \"Change a little\" get you started."
+   ],
+   [
+    "Pads",
+    "play on pads, keys or your keyboard, and record onto the grid in time."
+   ],
+   [
+    "My sounds",
+    "record up to 2 seconds of a tapped cup or your voice and use it as an instrument or drum kit."
+   ],
+   [
+    "Mouth beat",
+    "beatbox, and it becomes a beat."
+   ],
+   [
+    "Shape sounds",
+    "trim, reverse, add room, or try effects like robot and cave."
+   ],
+   [
+    "Arrange",
+    "12 sound sets, parts A–D, up to 4 bars, chords and playing styles, tempo and time (4/4, 3/4, 6/8)."
+   ]
+  ]
  },
  "ko": {
   "title": "Loop Mixer - 누구나 만드는 루프 믹서",
@@ -239,7 +272,40 @@
    "자리를 비운 사이 화면을 녹이고 깨뜨리는 화면 보호기"
   ],
   "free_code": "무료 코드 (선착순)",
-  "press": "보도자료"
+  "press": "보도자료",
+  "listen_t": "Loop Mixer로 만든 곡",
+  "listen_sub": "소리묶음 12종 중 3종으로 만든 데모 곡이에요. 눌러서 들어 보세요.",
+  "play_l": "재생",
+  "pause_l": "일시 정지",
+  "hero_listen": "데모 곡 들어 보기",
+  "gallery_t": "앱 둘러보기",
+  "inside_t": "앱에 담긴 것",
+  "inside": [
+   [
+    "찍기",
+    "칸을 눌러 만듭니다. '자동 채우기'와 '살짝 바꾸기'로 시작이 쉬워요."
+   ],
+   [
+    "연주",
+    "패드, 건반, 키보드로 치면 박자에 맞춰 칸에 녹음됩니다."
+   ],
+   [
+    "내 소리",
+    "컵 두드리는 소리나 목소리를 2초까지 녹음해 악기와 드럼으로 씁니다."
+   ],
+   [
+    "입비트",
+    "\"둥 츠 탁 츠\" 하면 비트가 됩니다."
+   ],
+   [
+    "다듬기",
+    "자르기, 거꾸로, 울림, 로봇·동굴 같은 효과."
+   ],
+   [
+    "곡 구성",
+    "소리묶음 12종, 파트 A–D, 최대 4마디, 화음과 치는 패턴, 빠르기와 박자(4/4, 3/4, 6/8)."
+   ]
+  ]
  },
  "ja": {
   "title": "Loop Mixer - 誰でも作れるループミキサー",
@@ -360,7 +426,40 @@
    "席を外している間に画面を溶かしたり割ったりするスクリーンセーバー"
   ],
   "free_code": "無料コード（先着順）",
-  "press": "プレス"
+  "press": "プレス",
+  "listen_t": "Loop Mixerで作った曲",
+  "listen_sub": "12種の音セットのうち3種で作ったデモ曲です。再生して聴いてみてください。",
+  "play_l": "再生",
+  "pause_l": "一時停止",
+  "hero_listen": "デモ曲を聴く",
+  "gallery_t": "アプリの中を見る",
+  "inside_t": "アプリでできること",
+  "inside": [
+   [
+    "置く",
+    "マスを押して作ります。「おまかせ」と「少し変える」で気軽に始められます。"
+   ],
+   [
+    "演奏",
+    "パッド、鍵盤、キーボードで弾くと、リズムに合わせてマスに録音されます。"
+   ],
+   [
+    "自分の音",
+    "コップをたたく音や声を2秒まで録音して、楽器やドラムにできます。"
+   ],
+   [
+    "口でビート",
+    "口で刻むとビートになります。"
+   ],
+   [
+    "音の調整",
+    "切り取り、逆再生、響き、ロボットや洞窟などの効果。"
+   ],
+   [
+    "曲の構成",
+    "音セット12種、パートA～D、最大4小節、コードと弾き方、速さと拍子（4/4、3/4、6/8）。"
+   ]
+  ]
  },
  "zh-Hans": {
   "title": "Loop Mixer - 人人都能玩的循环混音器",
@@ -481,7 +580,40 @@
    "趁你离开时让屏幕融化、碎裂、被水淹没的屏幕保护程序"
   ],
   "free_code": "免费兑换码（先到先得）",
-  "press": "媒体资料"
+  "press": "媒体资料",
+  "listen_t": "用 Loop Mixer 做的歌",
+  "listen_sub": "用 12 套音色中的 3 套做的演示歌曲。点一下就能听。",
+  "play_l": "播放",
+  "pause_l": "暂停",
+  "hero_listen": "听一首演示歌曲",
+  "gallery_t": "看看应用里面",
+  "inside_t": "应用里有什么",
+  "inside": [
+   [
+    "点格",
+    "点格子来编曲。“帮我填”和“稍微变一下”让起步很轻松。"
+   ],
+   [
+    "演奏",
+    "用打击垫、琴键或电脑键盘演奏，按节拍录进格子。"
+   ],
+   [
+    "我的声音",
+    "录下最长 2 秒的敲杯声或人声，当作乐器或鼓组使用。"
+   ],
+   [
+    "用嘴打节拍",
+    "用嘴打出节奏，就能变成鼓点。"
+   ],
+   [
+    "修饰声音",
+    "裁剪、倒放、加混响，还有机器人、山洞等效果。"
+   ],
+   [
+    "编排",
+    "12 套音色、A–D 段落、最多 4 小节、和弦与弹奏样式、速度与拍号（4/4、3/4、6/8）。"
+   ]
+  ]
  },
  "de": {
   "title": "Loop Mixer - Das Musik-Spielzeug zum Mitmachen",
@@ -602,7 +734,40 @@
    "Ein Bildschirmschoner, der deinen Bildschirm schmelzen, zerspringen und überfluten lässt"
   ],
   "free_code": "Gratis-Code (solange verfügbar)",
-  "press": "Presse"
+  "press": "Presse",
+  "listen_t": "Mit Loop Mixer gemacht",
+  "listen_sub": "Demo-Songs aus drei der 12 Klangsets. Drück auf Play und hör rein.",
+  "play_l": "Abspielen",
+  "pause_l": "Pause",
+  "hero_listen": "Demo-Song anhören",
+  "gallery_t": "Ein Blick in die App",
+  "inside_t": "Was drinsteckt",
+  "inside": [
+   [
+    "Setzen",
+    "Felder antippen. „Füll für mich“ und „Etwas ändern“ helfen beim Start."
+   ],
+   [
+    "Spielen",
+    "Auf Pads, Tasten oder Tastatur spielen und im Takt ins Raster aufnehmen."
+   ],
+   [
+    "Eigene Klänge",
+    "Bis zu 2 Sekunden aufnehmen, etwa eine Tasse oder deine Stimme, und als Instrument oder Schlagzeug nutzen."
+   ],
+   [
+    "Mund-Beat",
+    "Beatboxen, und daraus wird ein Beat."
+   ],
+   [
+    "Klang formen",
+    "Kürzen, rückwärts, Raum, Effekte wie Roboter oder Höhle."
+   ],
+   [
+    "Aufbauen",
+    "12 Klangsets, Teile A–D, bis zu 4 Takte, Akkorde und Spielarten, Tempo und Taktart (4/4, 3/4, 6/8)."
+   ]
+  ]
  },
  "fr": {
   "title": "Loop Mixer - Le jouet musical pour tous",
@@ -723,7 +888,40 @@
    "Un écran de veille qui fait fondre, éclater et inonder l'écran laissé ouvert"
   ],
   "free_code": "Code gratuit (premiers arrivés)",
-  "press": "Presse"
+  "press": "Presse",
+  "listen_t": "Des morceaux faits avec Loop Mixer",
+  "listen_sub": "Des morceaux de démo avec trois des 12 sets de sons. Appuyez sur lecture pour écouter.",
+  "play_l": "Lire",
+  "pause_l": "Pause",
+  "hero_listen": "Écouter un morceau de démo",
+  "gallery_t": "Aperçu de l'app",
+  "inside_t": "Ce que contient l'app",
+  "inside": [
+   [
+    "Placer",
+    "composez en touchant les cases. « Remplis pour moi » et « Changer un peu » aident à démarrer."
+   ],
+   [
+    "Jouer",
+    "sur les pads, les touches ou le clavier, et enregistrez en rythme dans la grille."
+   ],
+   [
+    "Mes sons",
+    "enregistrez jusqu'à 2 secondes (une tasse, votre voix) et faites-en un instrument ou une batterie."
+   ],
+   [
+    "Rythme à la bouche",
+    "faites du beatbox, il devient un rythme."
+   ],
+   [
+    "Façonner",
+    "couper, inverser, ajouter de l'ampleur, effets robot ou grotte."
+   ],
+   [
+    "Arranger",
+    "12 sets de sons, parties A–D, jusqu'à 4 mesures, accords et styles de jeu, tempo et mesure (4/4, 3/4, 6/8)."
+   ]
+  ]
  },
  "es": {
   "title": "Loop Mixer - El juguete musical para todos",
@@ -844,7 +1042,40 @@
    "Un protector de pantalla que derrite, rompe e inunda la pantalla que dejaste"
   ],
   "free_code": "Código gratis (hasta agotarse)",
-  "press": "Prensa"
+  "press": "Prensa",
+  "listen_t": "Canciones hechas con Loop Mixer",
+  "listen_sub": "Canciones de demostración con tres de los 12 juegos de sonidos. Pulsa y escucha.",
+  "play_l": "Reproducir",
+  "pause_l": "Pausa",
+  "hero_listen": "Escuchar una canción de demo",
+  "gallery_t": "Un vistazo a la app",
+  "inside_t": "Qué incluye",
+  "inside": [
+   [
+    "Marcar",
+    "compón tocando casillas. «Rellénalo tú» y «Cambiar un poco» te ayudan a empezar."
+   ],
+   [
+    "Tocar en vivo",
+    "usa pads, teclas o el teclado y graba a tempo en la cuadrícula."
+   ],
+   [
+    "Mis sonidos",
+    "graba hasta 2 segundos (una taza, tu voz) y úsalo como instrumento o batería."
+   ],
+   [
+    "Ritmo con la boca",
+    "haz beatbox y se convierte en ritmo."
+   ],
+   [
+    "Retoca el sonido",
+    "recorta, invierte, añade sala o efectos como robot y cueva."
+   ],
+   [
+    "Organiza",
+    "12 juegos de sonidos, partes A–D, hasta 4 compases, acordes y formas de tocar, tempo y compás (4/4, 3/4, 6/8)."
+   ]
+  ]
  },
  "pt-BR": {
   "title": "Loop Mixer - O brinquedo musical para todos",
@@ -965,6 +1196,39 @@
    "Um protetor de tela que derrete, quebra e inunda a tela que você deixou"
   ],
   "free_code": "Código grátis (enquanto durar)",
-  "press": "Imprensa"
+  "press": "Imprensa",
+  "listen_t": "Músicas feitas no Loop Mixer",
+  "listen_sub": "Músicas de demonstração com três dos 12 conjuntos de sons. Toque para ouvir.",
+  "play_l": "Tocar",
+  "pause_l": "Pausar",
+  "hero_listen": "Ouvir uma música de demonstração",
+  "gallery_t": "Por dentro do app",
+  "inside_t": "O que tem no app",
+  "inside": [
+   [
+    "Marcar",
+    "componha tocando nos quadros. \"Preencher pra mim\" e \"Mudar um pouco\" ajudam a começar."
+   ],
+   [
+    "Tocar",
+    "use pads, teclas ou o teclado e grave no tempo dentro da grade."
+   ],
+   [
+    "Meus sons",
+    "grave até 2 segundos (uma xícara, sua voz) e use como instrumento ou bateria."
+   ],
+   [
+    "Batida com a boca",
+    "faça beatbox e vira uma batida."
+   ],
+   [
+    "Ajuste o som",
+    "corte, inverta, dê ambiência ou use efeitos como robô e caverna."
+   ],
+   [
+    "Monte",
+    "12 conjuntos de sons, partes A–D, até 4 compassos, acordes e jeitos de tocar, velocidade e compasso (4/4, 3/4, 6/8)."
+   ]
+  ]
  }
 }

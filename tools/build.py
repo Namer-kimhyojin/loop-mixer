@@ -30,17 +30,31 @@ WHO_COLORS = ["#FF5A36", "#19D3C5", "#9B6BFF", "#FFB627"]
 LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="#FF5A36"/>'
         '<rect x="6" y="14" width="20" height="6" rx="2" fill="#19D3C5"/><rect x="9" y="8" width="14" height="5" rx="2" fill="#9B6BFF"/>'
         '<rect x="12" y="3" width="8" height="4" rx="1" fill="#FFB627"/></svg>')
+# Demo songs in audio/ (rendered from the app's sound sets): (file, name, colour)
+TRACKS = [("hype-pop", "Hype Pop", "#FF5A36"), ("neon-house", "Neon House", "#19D3C5"),
+          ("midnight-lofi", "Midnight Lo-Fi", "#9B6BFF")]
+INSIDE_COLORS = ["#FF5A36", "#FFB627", "#19D3C5", "#9B6BFF", "#19D3C5", "#FF5A36"]
+PLAY_ICON = ('<svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M6 3.5v13l11-6.5z" fill="currentColor"/>'
+             '<path class="i-pause" d="M5 3.5h3.5v13H5zM11.5 3.5H15v13h-3.5z" fill="currentColor"/></svg>')
+
+
+def wave_svg(peaks):
+    bars = "".join(f'<rect x="{i + .2:.1f}" y="{20 - (p * 18 + 1):.1f}" width=".6" height="{p * 36 + 2:.1f}" rx=".3"/>'
+                   for i, p in enumerate(peaks))
+    return f'<svg viewBox="0 0 {len(peaks)} 40" preserveAspectRatio="none" aria-hidden="true">{bars}</svg>'
+
+
 # Microsoft Store promo redemption links (public on purpose: first come, first served)
 PROMO = "https://go.microsoft.com/fwlink/?LinkId=532540&mstoken="
 LOOP_CODE = "JGC7T-VKKX4-VFP2C-CX4YR-MF22Z"
 # Other apps by the same developer: (name, website, Microsoft Store id, icon, promo code)
 OTHER_APPS = [
     ("Air Calendar", "https://namer-kimhyojin.github.io/DARK-CALENDAR/", "9MXQ08RF22K8", "WDPX6-Q26HH-7TY7C-DTTG2-FCR9Z",
-     "https://namer-kimhyojin.github.io/DARK-CALENDAR/assets/air-calendar-feather.webp"),
+     "img/apps/air-calendar.png"),
     ("Screen Pet", "https://namer-kimhyojin.github.io/screen-pet/", "9N560J0PX283", "HH4PT-VFTJH-3TDVF-9W6GY-VYJHZ",
-     "https://namer-kimhyojin.github.io/screen-pet/assets/icon.png"),
+     "img/apps/screen-pet.png"),
     ("Screen Oddity", "https://namer-kimhyojin.github.io/screen-oddity/", "9NXHNC1T0S8J", "H26QH-6XYMY-CV7PF-R37WH-FGQ6Z",
-     "https://namer-kimhyojin.github.io/screen-oddity/img/icon.png"),
+     "img/apps/screen-oddity.png"),
 ]
 WIN = ('<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/>'
        '<rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/>'
@@ -59,7 +73,7 @@ def get_buttons(d):
             f'<span class="soon"><b>{e(d["play"])}</b><span>{e(d["soon"])}</span></span></div>')
 
 
-def page(lang, d, css):
+def page(lang, d, css, tracks):
     up = "" if lang == "en" else "../"
     q = "" if lang == "en" else f"?lang={lang}"
     alts = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{url(l)}">' for l in LANGS)
@@ -84,9 +98,21 @@ def page(lang, d, css):
     faq = "".join(f'<details><summary>{e(qq)}</summary><p>{e(a).replace("{privacy}", links["privacy"]).replace("{github}", links["github"])}</p></details>'
                   for qq, a in d["faq"])
     apps = "".join(
-        f'<li><img src="{icon}" width="56" height="56" alt="" loading="lazy"><div><b>{name}</b><p>{e(desc)}</p>'
+        f'<li><img src="{up}{icon}" width="56" height="56" alt="" loading="lazy"><div><b>{name}</b><p>{e(desc)}</p>'
         f'<span class="links"><a href="{site}">{e(d["more_site"])}</a><a href="https://apps.microsoft.com/detail/{sid}">Microsoft Store</a><a class="free" href="{PROMO}{code}">{e(d["free_code"])}</a></span></div></li>'
         for (name, site, sid, code, icon), desc in zip(OTHER_APPS, d["more_apps"]))
+    track_cards = "".join(
+        f'<li class="track" style="--c:{c}"><div class="top"><button class="play" type="button" aria-label="{e(d["play_l"])} {name}">{PLAY_ICON}</button>'
+        f'<div><b>{name}</b><span>{tracks[f]["dur"] // 60}:{tracks[f]["dur"] % 60:02d}</span></div></div>'
+        f'<div class="wave">{wave_svg(tracks[f]["peaks"])}<div class="prog">{wave_svg(tracks[f]["peaks"])}</div></div>'
+        f'<audio preload="none" src="{up}audio/{f}.m4a"></audio></li>'
+        for f, name, c in TRACKS)
+    shots_caps = d["caps"][:5] + [d["padcap"]["6"]]
+    gallery = "".join(
+        f'<figure><img src="{up}img/{lang}_{i + 1}.webp" width="1600" height="900" loading="lazy" alt="{e(t)}"><figcaption>{e(t)}</figcaption></figure>'
+        for i, t in enumerate(shots_caps))
+    inside = "".join(f'<li style="--c:{c}"><b>{e(t)}</b><p>{e(b[:1].upper() + b[1:])}</p></li>'
+                     for c, (t, b) in zip(INSIDE_COLORS, d["inside"]))
     facts = "".join(f"<li>{e(x)}</li>" for x in d["facts"])
     opts = "".join(f'<option value="{l}"{" selected" if l == lang else ""}>{NAMES[l]}</option>' for l in LANGS)
     js_data = json.dumps({"caps": d["caps"], "padcap": d["padcap"]}, ensure_ascii=False)
@@ -136,13 +162,17 @@ if(t&&t!=='en'&&L.indexOf(t)>=0)location.replace(t+'/'+location.hash)}}catch(x){
 <div class="walls"><div class="wall">{"".join(rows)}</div>
 <p class="hint">{e(d["hint"])}</p></div>
 <div class="gets">{get_buttons(d)}
+<button class="listen" id="heroListen" type="button">{PLAY_ICON}<span>{e(d["hero_listen"])}</span></button>
 <ul class="facts">{facts}</ul></div>
 <figure class="screen" id="screen" style="--spill:rgba(255,90,54,.5)">
 <div class="frame"><img id="shot" src="{up}img/{lang}_1.webp" width="1600" height="900" alt="{e(d["caps"][0])}"></div>
 <figcaption><strong id="cap">{e(d["caps"][0])}</strong></figcaption>
 </figure>
 </section>
+<section class="band" id="listen" aria-labelledby="h-listen"><h2 id="h-listen">{e(d["listen_t"])}</h2><p class="sub">{e(d["listen_sub"])}</p><ul class="tracks">{track_cards}</ul></section>
 <section class="band" aria-labelledby="h-how"><h2 id="h-how">{e(d["how_t"])}</h2><ol class="cards steps">{steps}</ol></section>
+<section class="band" aria-labelledby="h-gallery"><div class="gtop"><h2 id="h-gallery">{e(d["gallery_t"])}</h2><span class="arrows"><button type="button" class="arrow" data-dir="-1" aria-label="&larr;">&larr;</button><button type="button" class="arrow" data-dir="1" aria-label="&rarr;">&rarr;</button></span></div><div class="gallery" id="gallery" tabindex="0">{gallery}</div></section>
+<section class="band" aria-labelledby="h-inside"><h2 id="h-inside">{e(d["inside_t"])}</h2><ul class="cards inside">{inside}</ul></section>
 <section class="band" aria-labelledby="h-who"><h2 id="h-who">{e(d["who_t"])}</h2><ul class="cards who">{who}</ul></section>
 <section class="band faq" aria-labelledby="h-faq"><h2 id="h-faq">{e(d["faq_t"])}</h2>{faq}</section>
 <section class="band final" aria-labelledby="h-cta"><h2 id="h-cta">{e(d["cta"])}</h2>{get_buttons(d)}</section>
@@ -150,7 +180,7 @@ if(t&&t!=='en'&&L.indexOf(t)>=0)location.replace(t+'/'+location.hash)}}catch(x){
 </main>
 <footer><a href="{up}privacy/{q}">{e(d["privacy"])}</a><a href="{up}licenses/{q}">{e(d["licences"])}</a><a href="{up}press/">{e(d["press"])}</a><a href="{GITHUB}">{e(d["support"])}</a><span>© 2026 Loop Mixer</span></footer>
 <script>
-const LANG={json.dumps(lang)},UP={json.dumps(up)},C={js_data},$=id=>document.getElementById(id);
+const LANG={json.dumps(lang)},UP={json.dumps(up)},C={js_data},PL={json.dumps([d["play_l"], d["pause_l"]], ensure_ascii=False)},$=id=>document.getElementById(id);
 $('lang').addEventListener('change',e=>{{const v=e.target.value;try{{localStorage.setItem('lm-lang',v)}}catch(x){{}}location.href=UP+(v==='en'?'':v+'/')}});
 function show(btn){{document.querySelectorAll('.pad').forEach(p=>p.setAttribute('aria-pressed',String(p===btn)));
  const f=+btn.dataset.f,s=+btn.dataset.s,t=C.padcap[f]||C.caps[s];
@@ -159,6 +189,19 @@ function show(btn){{document.querySelectorAll('.pad').forEach(p=>p.setAttribute(
  if(img.getAttribute('src')!==src){{img.classList.add('out');const n=new Image();n.src=src;
   n.decode().catch(()=>{{}}).then(()=>{{img.src=src;img.classList.remove('out')}})}}}}
 document.querySelectorAll('.pad').forEach(p=>p.addEventListener('click',()=>show(p)));
+let cur=null;
+document.querySelectorAll('.track').forEach(t=>{{const a=t.querySelector('audio'),b=t.querySelector('.play'),w=t.querySelector('.wave'),n=t.querySelector('b').textContent;
+ const go=()=>{{if(cur&&cur!==a)cur.pause();cur=a;a.play().catch(()=>{{}})}};
+ b.addEventListener('click',()=>a.paused?go():a.pause());
+ a.addEventListener('play',()=>{{t.classList.add('on');b.setAttribute('aria-label',PL[1]+' '+n)}});
+ a.addEventListener('pause',()=>{{t.classList.remove('on');b.setAttribute('aria-label',PL[0]+' '+n)}});
+ a.addEventListener('timeupdate',()=>{{if(a.duration)w.style.setProperty('--p',(a.currentTime/a.duration*100)+'%')}});
+ a.addEventListener('ended',()=>{{a.currentTime=0;w.style.setProperty('--p','0%')}});
+ w.addEventListener('click',ev=>{{const r=w.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width;
+  const seek=()=>{{a.currentTime=x*a.duration}};if(a.duration)seek();else a.addEventListener('loadedmetadata',seek,{{once:true}});if(a.paused)go()}})}});
+$('heroListen').addEventListener('click',()=>{{$('listen').scrollIntoView({{behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'}});
+ const b=document.querySelector('.track .play'),a=document.querySelector('.track audio');if(a.paused)b.click()}});
+document.querySelectorAll('.arrow').forEach(b=>b.addEventListener('click',()=>{{const g=$('gallery'),f=g.querySelector('figure');g.scrollBy({{left:+b.dataset.dir*(f.offsetWidth+16),behavior:'smooth'}})}}));
 for(let i=2;i<=6;i++){{const p=new Image();p.src=`${{UP}}img/${{LANG}}_${{i}}.webp`}}
 </script>
 </body>
@@ -259,10 +302,11 @@ def og_images():
 def main():
     strings = json.loads((ROOT / "src" / "strings.json").read_text(encoding="utf-8"))
     css = (ROOT / "src" / "site.css").read_text(encoding="utf-8")
+    tracks = json.loads((ROOT / "src" / "tracks.json").read_text(encoding="utf-8"))
     for l in LANGS:
         dest = ROOT / "index.html" if l == "en" else ROOT / l / "index.html"
         dest.parent.mkdir(exist_ok=True)
-        dest.write_text(page(l, strings[l], css), encoding="utf-8", newline="\n")
+        dest.write_text(page(l, strings[l], css, tracks), encoding="utf-8", newline="\n")
     (ROOT / "press" / "index.html").write_text(press_page(strings, css), encoding="utf-8", newline="\n")
     (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8", newline="\n")
     og_images()

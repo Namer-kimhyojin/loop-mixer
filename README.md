@@ -22,4 +22,6 @@ The pages are generated. Edit `src/strings.json` (text for all 8 languages) or `
 python tools/build.py
 ```
 
-This writes `index.html` (English), `<lang>/index.html` for the other languages, `sitemap.xml`, and the share images in `img/og/` (needs Pillow). Commit the generated files too; GitHub Pages serves them as they are.
+Demo songs live in `audio/` (from the app's `audition/<set>/demo.wav`, AAC 128k) and their waveforms in `src/tracks.json`.
+
+The build writes `index.html` (English), `<lang>/index.html` for the other languages, `sitemap.xml`, and the share images in `img/og/` (needs Pillow). Commit the generated files too; GitHub Pages serves them as they are.
