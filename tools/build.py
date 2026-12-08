@@ -148,7 +148,7 @@ if(t&&t!=='en'&&L.indexOf(t)>=0)location.replace(t+'/'+location.hash)}}catch(x){
 <section class="band final" aria-labelledby="h-cta"><h2 id="h-cta">{e(d["cta"])}</h2>{get_buttons(d)}</section>
 <section class="band" aria-labelledby="h-more"><h2 id="h-more">{e(d["more_t"])}</h2><ul class="apps">{apps}</ul></section>
 </main>
-<footer><a href="{up}privacy/{q}">{e(d["privacy"])}</a><a href="{up}licenses/{q}">{e(d["licences"])}</a><a href="{GITHUB}">{e(d["support"])}</a><span>© 2026 Loop Mixer</span></footer>
+<footer><a href="{up}privacy/{q}">{e(d["privacy"])}</a><a href="{up}licenses/{q}">{e(d["licences"])}</a><a href="{up}press/">{e(d["press"])}</a><a href="{GITHUB}">{e(d["support"])}</a><span>© 2026 Loop Mixer</span></footer>
 <script>
 const LANG={json.dumps(lang)},UP={json.dumps(up)},C={js_data},$=id=>document.getElementById(id);
 $('lang').addEventListener('change',e=>{{const v=e.target.value;try{{localStorage.setItem('lm-lang',v)}}catch(x){{}}location.href=UP+(v==='en'?'':v+'/')}});
@@ -166,12 +166,74 @@ for(let i=2;i<=6;i++){{const p=new Image();p.src=`${{UP}}img/${{LANG}}_${{i}}.we
 """
 
 
+def press_page(strings, css):
+    d = strings["en"]
+    css = css.split("/* sections below the hero */")[0].replace('url("fonts/', 'url("../fonts/')
+    shots = "".join(
+        f'<li><b>{NAMES[l]}</b> ' + " ".join(f'<a href="../img/{l}_{i}.webp">{i}</a>' for i in range(1, 7)) + "</li>"
+        for l in LANGS)
+    feats = "".join(f"<li>{e(f)}</li>" for f in d["feats"])
+    facts = [("Developer", "Independent developer"),
+             ("Platforms", "Windows (x64, ARM64) via Microsoft Store. Android coming soon"),
+             ("Languages", ", ".join(NAMES[l] for l in LANGS)),
+             ("Business model", "One purchase. No ads, no accounts, no in-app purchases"),
+             ("Website", f'<a href="{SITE}">{SITE}</a>'),
+             ("Microsoft Store", f'<a href="{STORE}">{STORE}</a>'),
+             ("Contact", f'<a href="{GITHUB}">GitHub issues</a>')]
+    rows = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in facts)
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop Mixer press kit</title>
+<meta name="description" content="Facts, description, logo and screenshots of Loop Mixer for press and creators.">
+<meta name="theme-color" content="#07070B">
+<link rel="canonical" href="{SITE}press/">
+<meta property="og:title" content="Loop Mixer press kit">
+<meta property="og:image" content="{SITE}img/og/en.png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+{css}article{{max-width:820px;padding:20px 0 40px}}h1{{max-width:none}}h2{{font-size:26px;margin:40px 0 12px}}
+p,li,td{{color:var(--text2)}}table{{border-collapse:collapse;width:100%}}th,td{{text-align:left;vertical-align:top;padding:10px 0;border-bottom:1px solid var(--line)}}
+th{{width:190px;color:var(--text3);font-weight:500;padding-right:16px}}.icons{{display:flex;gap:20px;align-items:center;flex-wrap:wrap}}.icons img{{width:96px;height:96px}}
+li b{{color:var(--text);display:inline-block;min-width:170px}}ul{{padding-left:20px}}li a{{margin-right:8px}}
+</style>
+</head>
+<body>
+<header><a class="mark" href="../">{LOGO}<span>Loop Mixer</span></a></header>
+<main><article>
+<h1>Press kit</h1>
+<p>Everything you need to write about Loop Mixer. You may use the logo and screenshots below in articles, reviews and videos about the app.</p>
+<h2>In one line</h2>
+<p>{e(d["short"])}</p>
+<h2>About</h2>
+<p>Loop Mixer is a tap-to-make music toy for Windows. You tap squares on a grid to build beats, bass, chords and melody, and whatever you tap fits. Record your voice, a clap or any sound and play it as an instrument on pads and keys, or turn a mouth beat into a drum pattern. Pick from 14 instruments and 12 sound sets, then save the finished song as M4A, FLAC or WAV. It works fully offline, with no accounts, no ads and no data collection.</p>
+<h2>Facts</h2>
+<table>{rows}</table>
+<h2>Features</h2>
+<ul>{feats}</ul>
+<h2>Logo</h2>
+<div class="icons"><img src="loop-mixer-icon.svg" alt="Loop Mixer icon">
+<p><a href="loop-mixer-icon.svg">SVG</a> · <a href="loop-mixer-icon-1024.png">PNG 1024×1024</a></p></div>
+<h2>Screenshots</h2>
+<p>1600×900 WebP, one set per language.</p>
+<ul>{shots}</ul>
+<p>Share images (1200×630 PNG): {" ".join(f'<a href="../img/og/{l}.png">{l}</a>' for l in LANGS)}</p>
+</article></main>
+<footer><a href="../privacy/">Privacy</a><a href="../licenses/">Licences</a><a href="{GITHUB}">Support</a><span>© 2026 Loop Mixer</span></footer>
+</body>
+</html>
+"""
+
+
 def sitemap():
     def entry(loc, alts):
         a = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in alts)
         return f"<url><loc>{loc}</loc>{a}</url>"
     alts = [(l, url(l)) for l in LANGS] + [("x-default", SITE)]
-    items = [entry(url(l), alts) for l in LANGS] + [entry(f"{SITE}{p}/", []) for p in ("privacy", "licenses")]
+    items = [entry(url(l), alts) for l in LANGS] + [entry(f"{SITE}{p}/", []) for p in ("privacy", "licenses", "press")]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(items) + "\n</urlset>\n")
@@ -201,6 +263,7 @@ def main():
         dest = ROOT / "index.html" if l == "en" else ROOT / l / "index.html"
         dest.parent.mkdir(exist_ok=True)
         dest.write_text(page(l, strings[l], css), encoding="utf-8", newline="\n")
+    (ROOT / "press" / "index.html").write_text(press_page(strings, css), encoding="utf-8", newline="\n")
     (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8", newline="\n")
     og_images()
     print("built", ", ".join(LANGS))

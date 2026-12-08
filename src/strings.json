@@ -117,7 +117,8 @@
    "Little friends that walk along your windows and icons",
    "A screensaver that melts, shatters and floods the screen you left"
   ],
-  "free_code": "Free code (while it lasts)"
+  "free_code": "Free code (while it lasts)",
+  "press": "Press"
  },
  "ko": {
   "title": "Loop Mixer - 누구나 만드는 루프 믹서",
@@ -237,7 +238,8 @@
    "창과 아이콘 위를 걸어 다니는 바탕화면의 작은 친구들",
    "자리를 비운 사이 화면을 녹이고 깨뜨리는 화면 보호기"
   ],
-  "free_code": "무료 코드 (선착순)"
+  "free_code": "무료 코드 (선착순)",
+  "press": "보도자료"
  },
  "ja": {
   "title": "Loop Mixer - 誰でも作れるループミキサー",
@@ -357,7 +359,8 @@
    "ウィンドウやアイコンの上を歩くデスクトップの小さな友だち",
    "席を外している間に画面を溶かしたり割ったりするスクリーンセーバー"
   ],
-  "free_code": "無料コード（先着順）"
+  "free_code": "無料コード（先着順）",
+  "press": "プレス"
  },
  "zh-Hans": {
   "title": "Loop Mixer - 人人都能玩的循环混音器",
@@ -477,7 +480,8 @@
    "在窗口和图标上走来走去的桌面小伙伴",
    "趁你离开时让屏幕融化、碎裂、被水淹没的屏幕保护程序"
   ],
-  "free_code": "免费兑换码（先到先得）"
+  "free_code": "免费兑换码（先到先得）",
+  "press": "媒体资料"
  },
  "de": {
   "title": "Loop Mixer - Das Musik-Spielzeug zum Mitmachen",
@@ -597,7 +601,8 @@
    "Kleine Freunde, die über deine Fenster und Symbole laufen",
    "Ein Bildschirmschoner, der deinen Bildschirm schmelzen, zerspringen und überfluten lässt"
   ],
-  "free_code": "Gratis-Code (solange verfügbar)"
+  "free_code": "Gratis-Code (solange verfügbar)",
+  "press": "Presse"
  },
  "fr": {
   "title": "Loop Mixer - Le jouet musical pour tous",
@@ -717,7 +722,8 @@
    "De petits compagnons qui se promènent sur vos fenêtres et icônes",
    "Un écran de veille qui fait fondre, éclater et inonder l'écran laissé ouvert"
   ],
-  "free_code": "Code gratuit (premiers arrivés)"
+  "free_code": "Code gratuit (premiers arrivés)",
+  "press": "Presse"
  },
  "es": {
   "title": "Loop Mixer - El juguete musical para todos",
@@ -837,7 +843,8 @@
    "Pequeños amigos que caminan sobre tus ventanas e iconos",
    "Un protector de pantalla que derrite, rompe e inunda la pantalla que dejaste"
   ],
-  "free_code": "Código gratis (hasta agotarse)"
+  "free_code": "Código gratis (hasta agotarse)",
+  "press": "Prensa"
  },
  "pt-BR": {
   "title": "Loop Mixer - O brinquedo musical para todos",
@@ -957,6 +964,7 @@
    "Amiguinhos que andam sobre suas janelas e ícones",
    "Um protetor de tela que derrete, quebra e inunda a tela que você deixou"
   ],
-  "free_code": "Código grátis (enquanto durar)"
+  "free_code": "Código grátis (enquanto durar)",
+  "press": "Imprensa"
  }
 }
