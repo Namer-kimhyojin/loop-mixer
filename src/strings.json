@@ -1,0 +1,1234 @@
+{
+ "en": {
+  "title": "Loop Mixer - Tap-to-Make Music Toy",
+  "short": "Tap cells to build beats and record your own sounds. Make a song without music skills.",
+  "feats": [
+   "Tap cells to make beats, bass, chords and melody",
+   "Record pad, key or keyboard playing in time",
+   "Record any sound and play it as an instrument on pads and keys",
+   "Turn a mouth beat into a drum pattern",
+   "12 sound sets, parts A⁠–⁠D, up to 4 bars",
+   "Save as M4A, FLAC or WAV, and share the song source",
+   "14 instruments, from a recorded grand piano to marimba, brass and choir",
+   "Fully offline. No account, no ads, no in-app purchases"
+  ],
+  "caps": [
+   "Tap cells to make your own beat",
+   "Melodies that fit, whatever you tap",
+   "Play the pads and record onto the grid",
+   "Pick sounds from 12 sound sets",
+   "Save your finished song and share it"
+  ],
+  "padcap": {
+   "2": "Your own sound becomes an instrument",
+   "6": "Pick from 14 instruments"
+  },
+  "rows": [
+   "Make",
+   "My sound",
+   "Instruments",
+   "Keep"
+  ],
+  "headline": "Make a song from your own sounds",
+  "store": "Get it from Microsoft Store",
+  "play": "Google Play",
+  "soon": "Coming soon",
+  "hint": "Press a pad to see it in the app",
+  "privacy": "Privacy",
+  "licences": "Licences",
+  "support": "Support",
+  "lang": "Language",
+  "facts": [
+   "One purchase. No ads, no accounts",
+   "Works offline",
+   "Windows (x64, ARM64). Android coming soon"
+  ],
+  "how_t": "How it works",
+  "how": [
+   [
+    "Tap",
+    "Tap cells on the grid. Beats, bass, chords and melody fall into place."
+   ],
+   [
+    "Record",
+    "Record your voice, a clap or any sound, then play it on pads and keys."
+   ],
+   [
+    "Save",
+    "Save the song as M4A, FLAC or WAV, or share the song source."
+   ]
+  ],
+  "who_t": "Made for",
+  "who": [
+   [
+    "First-time music makers",
+    "No theory, nothing to learn first. Whatever you tap fits."
+   ],
+   [
+    "Kids and families",
+    "Tap, listen, laugh. No ads and nothing to buy inside."
+   ],
+   [
+    "Classrooms",
+    "Works offline. No accounts, no data collected."
+   ],
+   [
+    "Beatboxers",
+    "Turn a mouth beat into a drum pattern and build on it."
+   ]
+  ],
+  "faq_t": "Questions",
+  "faq": [
+   [
+    "Do I need to know music?",
+    "No. Melodies fit whatever you tap, so you can start making a song right away."
+   ],
+   [
+    "Does it need the internet?",
+    "No. Loop Mixer works fully offline and never connects to the internet."
+   ],
+   [
+    "Are there ads, accounts or in-app purchases?",
+    "None. You buy it once on Microsoft Store and that is all."
+   ],
+   [
+    "Which devices does it run on?",
+    "Windows PCs with x64 or ARM64 chips. Touch, mouse and keyboard all work. Android is coming soon."
+   ],
+   [
+    "What happens to my recordings?",
+    "They stay on your device. Nothing is uploaded. Files leave only when you press Share. See the {privacy} for details."
+   ],
+   [
+    "What can I save?",
+    "Finished songs as M4A, FLAC or WAV, and a song source (.loopmix) that you can open again or share."
+   ],
+   [
+    "Where can I get help?",
+    "Open an issue on {github}. We read every one."
+   ]
+  ],
+  "faq_privacy": "privacy policy",
+  "cta": "Make your first loop today",
+  "more_t": "More apps from the same maker",
+  "more_site": "Website",
+  "more_apps": [
+   "A Windows desktop calendar you can place anywhere",
+   "Little friends that walk along your windows and icons",
+   "A screensaver that melts, shatters and floods the screen you left"
+  ],
+  "free_code": "Free code (while it lasts)",
+  "press": "Press",
+  "listen_t": "Songs made in Loop Mixer",
+  "listen_sub": "Demo songs from three of the 12 sound sets. Press play and listen.",
+  "play_l": "Play",
+  "pause_l": "Pause",
+  "hero_listen": "Listen to a demo song",
+  "gallery_t": "Look inside",
+  "inside_t": "What's inside",
+  "inside": [
+   [
+    "Step",
+    "build by tapping cells. \"Fill for me\" and \"Change a little\" get you started."
+   ],
+   [
+    "Pads",
+    "play on pads, keys or your keyboard, and record onto the grid in time."
+   ],
+   [
+    "My sounds",
+    "record up to 2 seconds of a tapped cup or your voice and use it as an instrument or drum kit."
+   ],
+   [
+    "Mouth beat",
+    "beatbox, and it becomes a beat."
+   ],
+   [
+    "Shape sounds",
+    "trim, reverse, add room, or try effects like robot and cave."
+   ],
+   [
+    "Arrange",
+    "12 sound sets, parts A–D, up to 4 bars, chords and playing styles, tempo and time (4/4, 3/4, 6/8)."
+   ]
+  ]
+ },
+ "ko": {
+  "title": "Loop Mixer - 누구나 만드는 루프 믹서",
+  "short": "칸을 눌러 비트를 찍고, 내 소리를 녹음해 노래를 만드세요. 음악을 몰라도 쉬워요.",
+  "feats": [
+   "칸을 눌러 만드는 비트, 베이스, 화음, 멜로디",
+   "패드·건반·키보드 연주를 박자에 맞춰 녹음",
+   "어떤 소리든 녹음해 패드와 건반으로 악기처럼 연주",
+   "입으로 내는 비트를 드럼 칸으로 변환",
+   "소리묶음 12종, 파트 A⁠–⁠D, 최대 4마디",
+   "M4A·FLAC·WAV로 저장, 곡 소스 공유",
+   "그랜드 피아노부터 마림바·합창까지 악기 14종",
+   "완전 오프라인. 계정, 광고, 인앱 결제 없음"
+  ],
+  "caps": [
+   "칸을 눌러 나만의 비트를 만드세요",
+   "어떻게 눌러도 어울리는 멜로디",
+   "패드로 연주하면 칸에 녹음돼요",
+   "소리묶음 12종에서 소리를 골라 보세요",
+   "완성한 곡을 파일로 저장하고 공유하세요"
+  ],
+  "padcap": {
+   "2": "내 소리가 악기가 돼요",
+   "6": "악기 14종에서 골라 보세요"
+  },
+  "rows": [
+   "만들기",
+   "내 소리",
+   "악기",
+   "간직"
+  ],
+  "headline": "내 소리로 만드는 내 노래",
+  "store": "Microsoft Store에서 받기",
+  "play": "Google Play",
+  "soon": "곧 출시",
+  "hint": "패드를 누르면 앱 화면이 바뀌어요",
+  "privacy": "개인정보 처리방침",
+  "licences": "라이선스",
+  "support": "문의",
+  "lang": "언어",
+  "facts": [
+   "한 번 구매. 광고·계정 없음",
+   "인터넷 없이 동작",
+   "Windows(x64, ARM64). Android 곧 출시"
+  ],
+  "how_t": "이렇게 만들어요",
+  "how": [
+   [
+    "누르기",
+    "칸을 누르면 비트, 베이스, 화음, 멜로디가 자리를 잡아요."
+   ],
+   [
+    "녹음하기",
+    "목소리, 박수, 어떤 소리든 녹음해 패드와 건반으로 연주해요."
+   ],
+   [
+    "저장하기",
+    "곡을 M4A·FLAC·WAV로 저장하거나 곡 소스를 공유해요."
+   ]
+  ],
+  "who_t": "이런 분께 맞아요",
+  "who": [
+   [
+    "음악이 처음인 분",
+    "이론도, 미리 배울 것도 없어요. 어떻게 눌러도 어울려요."
+   ],
+   [
+    "아이와 가족",
+    "누르고, 듣고, 웃어요. 광고도 인앱 결제도 없어요."
+   ],
+   [
+    "교실",
+    "인터넷 없이 동작해요. 계정도, 수집하는 데이터도 없어요."
+   ],
+   [
+    "비트박서",
+    "입으로 낸 비트를 드럼 칸으로 바꿔 곡을 쌓아요."
+   ]
+  ],
+  "faq_t": "자주 묻는 질문",
+  "faq": [
+   [
+    "음악을 몰라도 되나요?",
+    "네. 어떻게 눌러도 멜로디가 어울려서 바로 곡을 만들 수 있어요."
+   ],
+   [
+    "인터넷이 필요한가요?",
+    "아니요. 완전히 오프라인으로 동작하고 인터넷에 연결하지 않아요."
+   ],
+   [
+    "광고, 계정, 인앱 결제가 있나요?",
+    "없어요. Microsoft Store에서 한 번 구매하면 끝이에요."
+   ],
+   [
+    "어떤 기기에서 쓸 수 있나요?",
+    "x64 또는 ARM64 Windows PC에서 쓸 수 있어요. 터치, 마우스, 키보드 모두 돼요. Android는 곧 출시돼요."
+   ],
+   [
+    "녹음한 소리는 어디로 가나요?",
+    "기기에만 남고 업로드하지 않아요. 공유 버튼을 누를 때만 밖으로 나가요. 자세한 내용은 {privacy}을 보세요."
+   ],
+   [
+    "무엇을 저장할 수 있나요?",
+    "완성한 곡은 M4A·FLAC·WAV로, 다시 열거나 공유할 수 있는 곡 소스(.loopmix)도 저장해요."
+   ],
+   [
+    "도움은 어디서 받나요?",
+    "{github}에 이슈를 남겨 주세요. 모두 읽어요."
+   ]
+  ],
+  "faq_privacy": "개인정보 처리방침",
+  "cta": "오늘 첫 루프를 만들어 보세요",
+  "more_t": "같은 개발자의 다른 앱",
+  "more_site": "홈페이지",
+  "more_apps": [
+   "원하는 자리에 놓는 Windows 바탕화면 달력",
+   "창과 아이콘 위를 걸어 다니는 바탕화면의 작은 친구들",
+   "자리를 비운 사이 화면을 녹이고 깨뜨리는 화면 보호기"
+  ],
+  "free_code": "무료 코드 (선착순)",
+  "press": "보도자료",
+  "listen_t": "Loop Mixer로 만든 곡",
+  "listen_sub": "소리묶음 12종 중 3종으로 만든 데모 곡이에요. 눌러서 들어 보세요.",
+  "play_l": "재생",
+  "pause_l": "일시 정지",
+  "hero_listen": "데모 곡 들어 보기",
+  "gallery_t": "앱 둘러보기",
+  "inside_t": "앱에 담긴 것",
+  "inside": [
+   [
+    "찍기",
+    "칸을 눌러 만듭니다. '자동 채우기'와 '살짝 바꾸기'로 시작이 쉬워요."
+   ],
+   [
+    "연주",
+    "패드, 건반, 키보드로 치면 박자에 맞춰 칸에 녹음됩니다."
+   ],
+   [
+    "내 소리",
+    "컵 두드리는 소리나 목소리를 2초까지 녹음해 악기와 드럼으로 씁니다."
+   ],
+   [
+    "입비트",
+    "\"둥 츠 탁 츠\" 하면 비트가 됩니다."
+   ],
+   [
+    "다듬기",
+    "자르기, 거꾸로, 울림, 로봇·동굴 같은 효과."
+   ],
+   [
+    "곡 구성",
+    "소리묶음 12종, 파트 A–D, 최대 4마디, 화음과 치는 패턴, 빠르기와 박자(4/4, 3/4, 6/8)."
+   ]
+  ]
+ },
+ "ja": {
+  "title": "Loop Mixer - 誰でも作れるループミキサー",
+  "short": "マスを押してビートを作り、自分の音も録音。音楽の知識がなくても曲が作れます。",
+  "feats": [
+   "マスを押してビート、ベース、コード、メロディを作成",
+   "パッド・鍵盤・キーボードの演奏をリズムに合わせて録音",
+   "どんな音も録音して、パッドや鍵盤で楽器のように演奏",
+   "口で刻んだビートをドラムパターンに変換",
+   "音セット12種、パートA⁠～⁠D、最大4小節",
+   "M4A・FLAC・WAVで保存、曲のソースを共有",
+   "録音したグランドピアノからマリンバ、ブラス、合唱まで楽器14種",
+   "完全オフライン。アカウント、広告、アプリ内課金なし"
+  ],
+  "caps": [
+   "マスを押して自分だけのビートを作ろう",
+   "どこを押してもなじむメロディ",
+   "パッドで演奏してマスに録音",
+   "12種の音セットから音を選ぶ",
+   "完成した曲を保存して共有"
+  ],
+  "padcap": {
+   "2": "自分の音が楽器になる",
+   "6": "14種の楽器から選べます"
+  },
+  "rows": [
+   "作る",
+   "自分の音",
+   "楽器",
+   "残す"
+  ],
+  "headline": "自分の音で、自分の曲を",
+  "store": "Microsoft Store で入手",
+  "play": "Google Play",
+  "soon": "近日公開",
+  "hint": "パッドを押すとアプリの画面が変わります",
+  "privacy": "プライバシー",
+  "licences": "ライセンス",
+  "support": "サポート",
+  "lang": "言語",
+  "facts": [
+   "買い切り。広告・アカウントなし",
+   "オフラインで動作",
+   "Windows（x64、ARM64）。Android は近日公開"
+  ],
+  "how_t": "使い方",
+  "how": [
+   [
+    "押す",
+    "マスを押すと、ビート、ベース、コード、メロディが並びます。"
+   ],
+   [
+    "録る",
+    "声や手拍子、どんな音でも録音して、パッドや鍵盤で演奏できます。"
+   ],
+   [
+    "残す",
+    "曲をM4A・FLAC・WAVで保存したり、曲のソースを共有したりできます。"
+   ]
+  ],
+  "who_t": "こんな人に",
+  "who": [
+   [
+    "音楽がはじめての人",
+    "理論も事前の勉強もいりません。どこを押してもなじみます。"
+   ],
+   [
+    "子どもと家族",
+    "押して、聴いて、笑う。広告もアプリ内課金もありません。"
+   ],
+   [
+    "教室",
+    "オフラインで動作。アカウント不要、データ収集なし。"
+   ],
+   [
+    "ビートボクサー",
+    "口で刻んだビートをドラムパターンにして曲を重ねられます。"
+   ]
+  ],
+  "faq_t": "よくある質問",
+  "faq": [
+   [
+    "音楽の知識は必要ですか？",
+    "いいえ。どこを押してもメロディがなじむので、すぐに曲作りを始められます。"
+   ],
+   [
+    "インターネットは必要ですか？",
+    "いいえ。完全にオフラインで動作し、インターネットには接続しません。"
+   ],
+   [
+    "広告、アカウント、アプリ内課金はありますか？",
+    "ありません。Microsoft Storeで一度買えばそれだけです。"
+   ],
+   [
+    "どの機種で使えますか？",
+    "x64またはARM64のWindows PCで使えます。タッチ、マウス、キーボードに対応。Androidは近日公開です。"
+   ],
+   [
+    "録音した音はどうなりますか？",
+    "端末の中だけに残り、アップロードはしません。共有を押したときだけ外に出ます。詳しくは{privacy}をご覧ください。"
+   ],
+   [
+    "何を保存できますか？",
+    "完成した曲をM4A・FLAC・WAVで、もう一度開いたり共有したりできる曲のソース（.loopmix）も保存できます。"
+   ],
+   [
+    "サポートはどこですか？",
+    "{github}でissueを作成してください。すべて読んでいます。"
+   ]
+  ],
+  "faq_privacy": "プライバシーポリシー",
+  "cta": "今日、最初のループを作ろう",
+  "more_t": "同じ開発者のアプリ",
+  "more_site": "ウェブサイト",
+  "more_apps": [
+   "好きな場所に置けるWindowsデスクトップカレンダー",
+   "ウィンドウやアイコンの上を歩くデスクトップの小さな友だち",
+   "席を外している間に画面を溶かしたり割ったりするスクリーンセーバー"
+  ],
+  "free_code": "無料コード（先着順）",
+  "press": "プレス",
+  "listen_t": "Loop Mixerで作った曲",
+  "listen_sub": "12種の音セットのうち3種で作ったデモ曲です。再生して聴いてみてください。",
+  "play_l": "再生",
+  "pause_l": "一時停止",
+  "hero_listen": "デモ曲を聴く",
+  "gallery_t": "アプリの中を見る",
+  "inside_t": "アプリでできること",
+  "inside": [
+   [
+    "置く",
+    "マスを押して作ります。「おまかせ」と「少し変える」で気軽に始められます。"
+   ],
+   [
+    "演奏",
+    "パッド、鍵盤、キーボードで弾くと、リズムに合わせてマスに録音されます。"
+   ],
+   [
+    "自分の音",
+    "コップをたたく音や声を2秒まで録音して、楽器やドラムにできます。"
+   ],
+   [
+    "口でビート",
+    "口で刻むとビートになります。"
+   ],
+   [
+    "音の調整",
+    "切り取り、逆再生、響き、ロボットや洞窟などの効果。"
+   ],
+   [
+    "曲の構成",
+    "音セット12種、パートA～D、最大4小節、コードと弾き方、速さと拍子（4/4、3/4、6/8）。"
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "Loop Mixer - 人人都能玩的循环混音器",
+  "short": "点格子编节拍，录下自己的声音。不懂音乐也能做出一首歌。",
+  "feats": [
+   "点格子创作节拍、贝斯、和弦和旋律",
+   "打击垫、琴键或键盘演奏按节拍录入",
+   "录下任何声音，用打击垫和琴键当乐器演奏",
+   "把嘴打的节拍变成鼓点",
+   "12 套音色，A⁠–⁠D 段落，最多 4 小节",
+   "保存为 M4A、FLAC、WAV，分享歌曲源文件",
+   "14 种乐器：从实录三角钢琴到马林巴、铜管和合唱",
+   "完全离线。无账号、无广告、无应用内购买"
+  ],
+  "caps": [
+   "点格子做出你自己的节拍",
+   "怎么点都和谐的旋律",
+   "用打击垫演奏并录进格子",
+   "从 12 套音色中挑选声音",
+   "保存并分享完成的歌曲"
+  ],
+  "padcap": {
+   "2": "你的声音变成乐器",
+   "6": "从 14 种乐器中挑选"
+  },
+  "rows": [
+   "制作",
+   "我的声音",
+   "乐器",
+   "保留"
+  ],
+  "headline": "用你自己的声音做一首歌",
+  "store": "从 Microsoft Store 获取",
+  "play": "Google Play",
+  "soon": "即将推出",
+  "hint": "按下打击垫，查看应用里的画面",
+  "privacy": "隐私政策",
+  "licences": "许可证",
+  "support": "支持",
+  "lang": "语言",
+  "facts": [
+   "一次购买，无广告、无需账户",
+   "离线可用",
+   "Windows（x64、ARM64）。Android 即将推出"
+  ],
+  "how_t": "怎么玩",
+  "how": [
+   [
+    "点",
+    "点格子，节拍、贝斯、和弦和旋律就排好了。"
+   ],
+   [
+    "录",
+    "录下你的声音、拍手或任何声音，用打击垫和琴键来演奏。"
+   ],
+   [
+    "存",
+    "把歌曲保存为 M4A、FLAC 或 WAV，或分享歌曲源文件。"
+   ]
+  ],
+  "who_t": "适合谁",
+  "who": [
+   [
+    "第一次做音乐的人",
+    "不用懂乐理，也不用先学。怎么点都好听。"
+   ],
+   [
+    "孩子和家庭",
+    "点一点，听一听，笑一笑。没有广告，没有应用内购买。"
+   ],
+   [
+    "课堂",
+    "离线可用。无需账户，不收集数据。"
+   ],
+   [
+    "Beatbox 玩家",
+    "把嘴打的节拍变成鼓点，再往上叠加。"
+   ]
+  ],
+  "faq_t": "常见问题",
+  "faq": [
+   [
+    "需要懂音乐吗？",
+    "不需要。怎么点旋律都和谐，马上就能开始做歌。"
+   ],
+   [
+    "需要联网吗？",
+    "不需要。Loop Mixer 完全离线运行，从不连接互联网。"
+   ],
+   [
+    "有广告、账户或应用内购买吗？",
+    "都没有。在 Microsoft Store 买一次就够了。"
+   ],
+   [
+    "支持哪些设备？",
+    "x64 或 ARM64 的 Windows 电脑。支持触屏、鼠标和键盘。Android 即将推出。"
+   ],
+   [
+    "我的录音会去哪里？",
+    "只留在你的设备上，不会上传。只有按下分享时文件才会离开设备。详见{privacy}。"
+   ],
+   [
+    "可以保存什么？",
+    "完成的歌曲可保存为 M4A、FLAC 或 WAV，还有可再次打开或分享的歌曲源文件（.loopmix）。"
+   ],
+   [
+    "在哪里获得帮助？",
+    "请在 {github} 提交 issue，我们每条都会看。"
+   ]
+  ],
+  "faq_privacy": "隐私政策",
+  "cta": "今天就做出你的第一个循环",
+  "more_t": "同一开发者的其他应用",
+  "more_site": "官网",
+  "more_apps": [
+   "可以放在任意位置的 Windows 桌面日历",
+   "在窗口和图标上走来走去的桌面小伙伴",
+   "趁你离开时让屏幕融化、碎裂、被水淹没的屏幕保护程序"
+  ],
+  "free_code": "免费兑换码（先到先得）",
+  "press": "媒体资料",
+  "listen_t": "用 Loop Mixer 做的歌",
+  "listen_sub": "用 12 套音色中的 3 套做的演示歌曲。点一下就能听。",
+  "play_l": "播放",
+  "pause_l": "暂停",
+  "hero_listen": "听一首演示歌曲",
+  "gallery_t": "看看应用里面",
+  "inside_t": "应用里有什么",
+  "inside": [
+   [
+    "点格",
+    "点格子来编曲。“帮我填”和“稍微变一下”让起步很轻松。"
+   ],
+   [
+    "演奏",
+    "用打击垫、琴键或电脑键盘演奏，按节拍录进格子。"
+   ],
+   [
+    "我的声音",
+    "录下最长 2 秒的敲杯声或人声，当作乐器或鼓组使用。"
+   ],
+   [
+    "用嘴打节拍",
+    "用嘴打出节奏，就能变成鼓点。"
+   ],
+   [
+    "修饰声音",
+    "裁剪、倒放、加混响，还有机器人、山洞等效果。"
+   ],
+   [
+    "编排",
+    "12 套音色、A–D 段落、最多 4 小节、和弦与弹奏样式、速度与拍号（4/4、3/4、6/8）。"
+   ]
+  ]
+ },
+ "de": {
+  "title": "Loop Mixer - Das Musik-Spielzeug zum Mitmachen",
+  "short": "Felder antippen, Beats bauen, eigene Klänge aufnehmen. Songs machen ohne Musikkenntnisse.",
+  "feats": [
+   "Beat, Bass, Akkorde und Melodie per Feld setzen",
+   "Spiel auf Pads, Tasten oder Tastatur im Takt aufnehmen",
+   "Jeden Klang aufnehmen und auf Pads und Tasten als Instrument spielen",
+   "Beatboxen in ein Schlagzeugmuster verwandeln",
+   "12 Klangsets, Teile A⁠–⁠D, bis zu 4 Takte",
+   "Als M4A, FLAC oder WAV speichern, Projekt teilen",
+   "14 Instrumente, vom aufgenommenen Flügel bis Marimba, Blechbläser und Chor",
+   "Komplett offline. Kein Konto, keine Werbung, keine In-App-Käufe"
+  ],
+  "caps": [
+   "Felder antippen und deinen Beat bauen",
+   "Melodien, die immer passen",
+   "Auf den Pads spielen und ins Raster aufnehmen",
+   "Klänge aus 12 Klangsets wählen",
+   "Fertigen Song speichern und teilen"
+  ],
+  "padcap": {
+   "2": "Dein Klang wird zum Instrument",
+   "6": "Wähle aus 14 Instrumenten"
+  },
+  "rows": [
+   "Bauen",
+   "Mein Klang",
+   "Instrumente",
+   "Behalten"
+  ],
+  "headline": "Dein Song aus deinen eigenen Klängen",
+  "store": "Im Microsoft Store holen",
+  "play": "Google Play",
+  "soon": "Demnächst",
+  "hint": "Drück ein Pad, um es in der App zu sehen",
+  "privacy": "Datenschutz",
+  "licences": "Lizenzen",
+  "support": "Hilfe",
+  "lang": "Sprache",
+  "facts": [
+   "Einmal kaufen. Keine Werbung, kein Konto",
+   "Funktioniert offline",
+   "Windows (x64, ARM64). Android demnächst"
+  ],
+  "how_t": "So geht's",
+  "how": [
+   [
+    "Tippen",
+    "Felder im Raster antippen. Beat, Bass, Akkorde und Melodie fügen sich zusammen."
+   ],
+   [
+    "Aufnehmen",
+    "Stimme, Klatschen oder jeden Klang aufnehmen und auf Pads und Tasten spielen."
+   ],
+   [
+    "Speichern",
+    "Den Song als M4A, FLAC oder WAV speichern oder das Projekt teilen."
+   ]
+  ],
+  "who_t": "Gemacht für",
+  "who": [
+   [
+    "Musik-Neulinge",
+    "Keine Theorie, nichts vorher lernen. Alles, was du tippst, passt."
+   ],
+   [
+    "Kinder und Familien",
+    "Tippen, hören, lachen. Keine Werbung, keine In-App-Käufe."
+   ],
+   [
+    "Schulklassen",
+    "Funktioniert offline. Keine Konten, keine Datenerhebung."
+   ],
+   [
+    "Beatboxer",
+    "Beatboxen in ein Schlagzeugmuster verwandeln und darauf aufbauen."
+   ]
+  ],
+  "faq_t": "Fragen",
+  "faq": [
+   [
+    "Muss ich Noten können?",
+    "Nein. Melodien passen immer, egal was du tippst. Du kannst sofort loslegen."
+   ],
+   [
+    "Brauche ich Internet?",
+    "Nein. Loop Mixer läuft komplett offline und verbindet sich nie mit dem Internet."
+   ],
+   [
+    "Gibt es Werbung, Konten oder In-App-Käufe?",
+    "Nichts davon. Einmal im Microsoft Store kaufen, fertig."
+   ],
+   [
+    "Auf welchen Geräten läuft es?",
+    "Auf Windows-PCs mit x64- oder ARM64-Prozessor. Touch, Maus und Tastatur funktionieren. Android folgt demnächst."
+   ],
+   [
+    "Was passiert mit meinen Aufnahmen?",
+    "Sie bleiben auf deinem Gerät. Nichts wird hochgeladen. Dateien verlassen es nur, wenn du auf Teilen drückst. Details in der {privacy}."
+   ],
+   [
+    "Was kann ich speichern?",
+    "Fertige Songs als M4A, FLAC oder WAV und ein Projekt (.loopmix), das du wieder öffnen oder teilen kannst."
+   ],
+   [
+    "Wo bekomme ich Hilfe?",
+    "Eröffne ein Issue auf {github}. Wir lesen jedes."
+   ]
+  ],
+  "faq_privacy": "Datenschutzerklärung",
+  "cta": "Bau heute deinen ersten Loop",
+  "more_t": "Weitere Apps vom selben Entwickler",
+  "more_site": "Website",
+  "more_apps": [
+   "Ein Windows-Desktopkalender, genau dort, wo du ihn willst",
+   "Kleine Freunde, die über deine Fenster und Symbole laufen",
+   "Ein Bildschirmschoner, der deinen Bildschirm schmelzen, zerspringen und überfluten lässt"
+  ],
+  "free_code": "Gratis-Code (solange verfügbar)",
+  "press": "Presse",
+  "listen_t": "Mit Loop Mixer gemacht",
+  "listen_sub": "Demo-Songs aus drei der 12 Klangsets. Drück auf Play und hör rein.",
+  "play_l": "Abspielen",
+  "pause_l": "Pause",
+  "hero_listen": "Demo-Song anhören",
+  "gallery_t": "Ein Blick in die App",
+  "inside_t": "Was drinsteckt",
+  "inside": [
+   [
+    "Setzen",
+    "Felder antippen. „Füll für mich“ und „Etwas ändern“ helfen beim Start."
+   ],
+   [
+    "Spielen",
+    "Auf Pads, Tasten oder Tastatur spielen und im Takt ins Raster aufnehmen."
+   ],
+   [
+    "Eigene Klänge",
+    "Bis zu 2 Sekunden aufnehmen, etwa eine Tasse oder deine Stimme, und als Instrument oder Schlagzeug nutzen."
+   ],
+   [
+    "Mund-Beat",
+    "Beatboxen, und daraus wird ein Beat."
+   ],
+   [
+    "Klang formen",
+    "Kürzen, rückwärts, Raum, Effekte wie Roboter oder Höhle."
+   ],
+   [
+    "Aufbauen",
+    "12 Klangsets, Teile A–D, bis zu 4 Takte, Akkorde und Spielarten, Tempo und Taktart (4/4, 3/4, 6/8)."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Loop Mixer - Le jouet musical pour tous",
+  "short": "Touchez les cases, créez des rythmes, enregistrez vos sons. Sans aucune notion de musique.",
+  "feats": [
+   "Rythme, basse, accords et mélodie case par case",
+   "Enregistrez en rythme votre jeu sur pads, touches ou clavier",
+   "Enregistrez n'importe quel son et jouez-le comme un instrument sur les pads et le clavier",
+   "Le beatbox devient un motif de batterie",
+   "12 sets de sons, parties A⁠–⁠D, jusqu'à 4 mesures",
+   "Export M4A, FLAC ou WAV et partage du fichier source",
+   "14 instruments, d'un vrai piano à queue enregistré au marimba, aux cuivres et au chœur",
+   "Hors ligne. Sans compte, sans publicité, sans achats intégrés"
+  ],
+  "caps": [
+   "Touchez les cases pour créer votre rythme",
+   "Des mélodies qui s'accordent toujours",
+   "Jouez sur les pads et enregistrez dans la grille",
+   "Choisissez parmi 12 sets de sons",
+   "Enregistrez et partagez votre morceau"
+  ],
+  "padcap": {
+   "2": "Votre son devient un instrument",
+   "6": "Choisissez parmi 14 instruments"
+  },
+  "rows": [
+   "Créer",
+   "Mon son",
+   "Instruments",
+   "Garder"
+  ],
+  "headline": "Votre chanson, avec vos propres sons",
+  "store": "Obtenir sur le Microsoft Store",
+  "play": "Google Play",
+  "soon": "Bientôt",
+  "hint": "Appuyez sur un pad pour le voir dans l'app",
+  "privacy": "Confidentialité",
+  "licences": "Licences",
+  "support": "Aide",
+  "lang": "Langue",
+  "facts": [
+   "Un seul achat. Ni pub, ni compte",
+   "Fonctionne hors ligne",
+   "Windows (x64, ARM64). Android bientôt"
+  ],
+  "how_t": "Comment ça marche",
+  "how": [
+   [
+    "Touchez",
+    "Touchez les cases de la grille. Rythme, basse, accords et mélodie se mettent en place."
+   ],
+   [
+    "Enregistrez",
+    "Enregistrez votre voix, un clap ou n'importe quel son, puis jouez-le sur les pads et le clavier."
+   ],
+   [
+    "Gardez",
+    "Enregistrez le morceau en M4A, FLAC ou WAV, ou partagez le fichier source."
+   ]
+  ],
+  "who_t": "Pour qui",
+  "who": [
+   [
+    "Débutants en musique",
+    "Aucune théorie, rien à apprendre avant. Tout ce que vous touchez sonne juste."
+   ],
+   [
+    "Enfants et familles",
+    "Touchez, écoutez, riez. Sans publicité ni achats intégrés."
+   ],
+   [
+    "Salles de classe",
+    "Fonctionne hors ligne. Sans compte, aucune donnée collectée."
+   ],
+   [
+    "Beatboxeurs",
+    "Transformez votre beatbox en motif de batterie et construisez dessus."
+   ]
+  ],
+  "faq_t": "Questions",
+  "faq": [
+   [
+    "Faut-il savoir faire de la musique ?",
+    "Non. Les mélodies s'accordent toujours, quoi que vous touchiez. Vous pouvez commencer tout de suite."
+   ],
+   [
+    "Faut-il Internet ?",
+    "Non. Loop Mixer fonctionne entièrement hors ligne et ne se connecte jamais à Internet."
+   ],
+   [
+    "Y a-t-il des pubs, un compte ou des achats intégrés ?",
+    "Rien de tout ça. Un seul achat sur le Microsoft Store, c'est tout."
+   ],
+   [
+    "Sur quels appareils ?",
+    "Les PC Windows à processeur x64 ou ARM64. Tactile, souris et clavier fonctionnent. Android arrive bientôt."
+   ],
+   [
+    "Que deviennent mes enregistrements ?",
+    "Ils restent sur votre appareil. Rien n'est envoyé en ligne. Un fichier ne sort que si vous appuyez sur Partager. Détails dans la {privacy}."
+   ],
+   [
+    "Que puis-je enregistrer ?",
+    "Vos morceaux en M4A, FLAC ou WAV, et un fichier source (.loopmix) à rouvrir ou à partager."
+   ],
+   [
+    "Où trouver de l'aide ?",
+    "Ouvrez une issue sur {github}. Nous les lisons toutes."
+   ]
+  ],
+  "faq_privacy": "politique de confidentialité",
+  "cta": "Créez votre première boucle aujourd'hui",
+  "more_t": "Autres apps du même développeur",
+  "more_site": "Site web",
+  "more_apps": [
+   "Un calendrier de bureau Windows à placer où vous voulez",
+   "De petits compagnons qui se promènent sur vos fenêtres et icônes",
+   "Un écran de veille qui fait fondre, éclater et inonder l'écran laissé ouvert"
+  ],
+  "free_code": "Code gratuit (premiers arrivés)",
+  "press": "Presse",
+  "listen_t": "Des morceaux faits avec Loop Mixer",
+  "listen_sub": "Des morceaux de démo avec trois des 12 sets de sons. Appuyez sur lecture pour écouter.",
+  "play_l": "Lire",
+  "pause_l": "Pause",
+  "hero_listen": "Écouter un morceau de démo",
+  "gallery_t": "Aperçu de l'app",
+  "inside_t": "Ce que contient l'app",
+  "inside": [
+   [
+    "Placer",
+    "composez en touchant les cases. « Remplis pour moi » et « Changer un peu » aident à démarrer."
+   ],
+   [
+    "Jouer",
+    "sur les pads, les touches ou le clavier, et enregistrez en rythme dans la grille."
+   ],
+   [
+    "Mes sons",
+    "enregistrez jusqu'à 2 secondes (une tasse, votre voix) et faites-en un instrument ou une batterie."
+   ],
+   [
+    "Rythme à la bouche",
+    "faites du beatbox, il devient un rythme."
+   ],
+   [
+    "Façonner",
+    "couper, inverser, ajouter de l'ampleur, effets robot ou grotte."
+   ],
+   [
+    "Arranger",
+    "12 sets de sons, parties A–D, jusqu'à 4 mesures, accords et styles de jeu, tempo et mesure (4/4, 3/4, 6/8)."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Loop Mixer - El juguete musical para todos",
+  "short": "Toca casillas, crea ritmos y graba tus sonidos. Haz una canción sin saber música.",
+  "feats": [
+   "Ritmo, bajo, acordes y melodía casilla a casilla",
+   "Graba a tempo lo que tocas en pads, teclas o teclado",
+   "Graba cualquier sonido y tócalo como instrumento en pads y teclas",
+   "Convierte el beatbox en un patrón de batería",
+   "12 juegos de sonidos, partes A⁠–⁠D, hasta 4 compases",
+   "Guarda en M4A, FLAC o WAV y comparte el proyecto",
+   "14 instrumentos, desde un piano de cola grabado hasta marimba, metales y coro",
+   "Sin conexión. Sin cuenta, sin anuncios, sin compras"
+  ],
+  "caps": [
+   "Toca casillas y crea tu propio ritmo",
+   "Melodías que siempre encajan",
+   "Toca los pads y graba en la cuadrícula",
+   "Elige entre 12 juegos de sonidos",
+   "Guarda y comparte tu canción"
+  ],
+  "padcap": {
+   "2": "Tu sonido se convierte en instrumento",
+   "6": "Elige entre 14 instrumentos"
+  },
+  "rows": [
+   "Crear",
+   "Mi sonido",
+   "Instrumentos",
+   "Conservar"
+  ],
+  "headline": "Tu canción, con tus propios sonidos",
+  "store": "Obtener en Microsoft Store",
+  "play": "Google Play",
+  "soon": "Próximamente",
+  "hint": "Pulsa un pad para verlo en la app",
+  "privacy": "Privacidad",
+  "licences": "Licencias",
+  "support": "Ayuda",
+  "lang": "Idioma",
+  "facts": [
+   "Un solo pago. Sin anuncios ni cuentas",
+   "Funciona sin conexión",
+   "Windows (x64, ARM64). Android próximamente"
+  ],
+  "how_t": "Cómo funciona",
+  "how": [
+   [
+    "Toca",
+    "Toca casillas en la cuadrícula. Ritmo, bajo, acordes y melodía encajan solos."
+   ],
+   [
+    "Graba",
+    "Graba tu voz, una palmada o cualquier sonido y tócalo en pads y teclas."
+   ],
+   [
+    "Guarda",
+    "Guarda la canción en M4A, FLAC o WAV, o comparte el proyecto."
+   ]
+  ],
+  "who_t": "Para quién",
+  "who": [
+   [
+    "Quien empieza en la música",
+    "Sin teoría ni nada que aprender antes. Todo lo que tocas encaja."
+   ],
+   [
+    "Niños y familias",
+    "Toca, escucha y ríe. Sin anuncios ni compras dentro de la app."
+   ],
+   [
+    "Aulas",
+    "Funciona sin conexión. Sin cuentas y sin recoger datos."
+   ],
+   [
+    "Beatboxers",
+    "Convierte tu beatbox en un patrón de batería y construye encima."
+   ]
+  ],
+  "faq_t": "Preguntas",
+  "faq": [
+   [
+    "¿Necesito saber música?",
+    "No. Las melodías encajan toques lo que toques, así que puedes empezar ya."
+   ],
+   [
+    "¿Necesita internet?",
+    "No. Loop Mixer funciona totalmente sin conexión y nunca se conecta a internet."
+   ],
+   [
+    "¿Tiene anuncios, cuentas o compras dentro de la app?",
+    "Nada de eso. Lo compras una vez en Microsoft Store y listo."
+   ],
+   [
+    "¿En qué dispositivos funciona?",
+    "En PC con Windows y procesador x64 o ARM64. Funciona con pantalla táctil, ratón y teclado. Android llegará pronto."
+   ],
+   [
+    "¿Qué pasa con mis grabaciones?",
+    "Se quedan en tu dispositivo. No se sube nada. Los archivos solo salen si pulsas Compartir. Más detalles en la {privacy}."
+   ],
+   [
+    "¿Qué puedo guardar?",
+    "Canciones terminadas en M4A, FLAC o WAV, y un proyecto (.loopmix) para volver a abrir o compartir."
+   ],
+   [
+    "¿Dónde consigo ayuda?",
+    "Abre una issue en {github}. Las leemos todas."
+   ]
+  ],
+  "faq_privacy": "política de privacidad",
+  "cta": "Haz tu primer loop hoy",
+  "more_t": "Más apps del mismo desarrollador",
+  "more_site": "Sitio web",
+  "more_apps": [
+   "Un calendario de escritorio para Windows, donde tú quieras",
+   "Pequeños amigos que caminan sobre tus ventanas e iconos",
+   "Un protector de pantalla que derrite, rompe e inunda la pantalla que dejaste"
+  ],
+  "free_code": "Código gratis (hasta agotarse)",
+  "press": "Prensa",
+  "listen_t": "Canciones hechas con Loop Mixer",
+  "listen_sub": "Canciones de demostración con tres de los 12 juegos de sonidos. Pulsa y escucha.",
+  "play_l": "Reproducir",
+  "pause_l": "Pausa",
+  "hero_listen": "Escuchar una canción de demo",
+  "gallery_t": "Un vistazo a la app",
+  "inside_t": "Qué incluye",
+  "inside": [
+   [
+    "Marcar",
+    "compón tocando casillas. «Rellénalo tú» y «Cambiar un poco» te ayudan a empezar."
+   ],
+   [
+    "Tocar en vivo",
+    "usa pads, teclas o el teclado y graba a tempo en la cuadrícula."
+   ],
+   [
+    "Mis sonidos",
+    "graba hasta 2 segundos (una taza, tu voz) y úsalo como instrumento o batería."
+   ],
+   [
+    "Ritmo con la boca",
+    "haz beatbox y se convierte en ritmo."
+   ],
+   [
+    "Retoca el sonido",
+    "recorta, invierte, añade sala o efectos como robot y cueva."
+   ],
+   [
+    "Organiza",
+    "12 juegos de sonidos, partes A–D, hasta 4 compases, acordes y formas de tocar, tempo y compás (4/4, 3/4, 6/8)."
+   ]
+  ]
+ },
+ "pt-BR": {
+  "title": "Loop Mixer - O brinquedo musical para todos",
+  "short": "Toque nos quadros, crie batidas e grave seus sons. Faça uma música sem saber música.",
+  "feats": [
+   "Batida, baixo, acordes e melodia quadro a quadro",
+   "Grave no tempo o que tocar em pads, teclas ou teclado",
+   "Grave qualquer som e toque como instrumento nos pads e teclas",
+   "Transforme beatbox em um padrão de bateria",
+   "12 conjuntos de sons, partes A⁠–⁠D, até 4 compassos",
+   "Salve em M4A, FLAC ou WAV e compartilhe o projeto",
+   "14 instrumentos, de um piano de cauda gravado a marimba, metais e coral",
+   "Totalmente offline. Sem conta, sem anúncios, sem compras"
+  ],
+  "caps": [
+   "Toque nos quadros e crie sua batida",
+   "Melodias que sempre combinam",
+   "Toque nos pads e grave na grade",
+   "Escolha sons em 12 conjuntos",
+   "Salve e compartilhe sua música"
+  ],
+  "padcap": {
+   "2": "Seu som vira instrumento",
+   "6": "Escolha entre 14 instrumentos"
+  },
+  "rows": [
+   "Criar",
+   "Meu som",
+   "Instrumentos",
+   "Guardar"
+  ],
+  "headline": "Sua música com os seus próprios sons",
+  "store": "Baixar na Microsoft Store",
+  "play": "Google Play",
+  "soon": "Em breve",
+  "hint": "Toque em um pad para vê-lo no app",
+  "privacy": "Privacidade",
+  "licences": "Licenças",
+  "support": "Suporte",
+  "lang": "Idioma",
+  "facts": [
+   "Uma compra. Sem anúncios nem contas",
+   "Funciona offline",
+   "Windows (x64, ARM64). Android em breve"
+  ],
+  "how_t": "Como funciona",
+  "how": [
+   [
+    "Toque",
+    "Toque nos quadros da grade. Batida, baixo, acordes e melodia se encaixam."
+   ],
+   [
+    "Grave",
+    "Grave sua voz, uma palma ou qualquer som e toque nos pads e teclas."
+   ],
+   [
+    "Salve",
+    "Salve a música em M4A, FLAC ou WAV, ou compartilhe o projeto."
+   ]
+  ],
+  "who_t": "Para quem",
+  "who": [
+   [
+    "Quem está começando",
+    "Sem teoria, nada para aprender antes. Tudo o que você toca combina."
+   ],
+   [
+    "Crianças e famílias",
+    "Toque, ouça e ria. Sem anúncios nem compras no app."
+   ],
+   [
+    "Salas de aula",
+    "Funciona offline. Sem contas e sem coleta de dados."
+   ],
+   [
+    "Beatboxers",
+    "Transforme beatbox em um padrão de bateria e construa em cima."
+   ]
+  ],
+  "faq_t": "Perguntas",
+  "faq": [
+   [
+    "Preciso saber música?",
+    "Não. As melodias sempre combinam, toque o que tocar, então dá para começar na hora."
+   ],
+   [
+    "Precisa de internet?",
+    "Não. O Loop Mixer funciona totalmente offline e nunca se conecta à internet."
+   ],
+   [
+    "Tem anúncios, contas ou compras no app?",
+    "Nada disso. Você compra uma vez na Microsoft Store e pronto."
+   ],
+   [
+    "Em quais aparelhos funciona?",
+    "Em PCs com Windows e processador x64 ou ARM64. Funciona com toque, mouse e teclado. Android em breve."
+   ],
+   [
+    "O que acontece com minhas gravações?",
+    "Ficam no seu aparelho. Nada é enviado. Os arquivos só saem quando você toca em Compartilhar. Detalhes na {privacy}."
+   ],
+   [
+    "O que posso salvar?",
+    "Músicas prontas em M4A, FLAC ou WAV, e um projeto (.loopmix) para abrir de novo ou compartilhar."
+   ],
+   [
+    "Onde consigo ajuda?",
+    "Abra uma issue no {github}. Lemos todas."
+   ]
+  ],
+  "faq_privacy": "política de privacidade",
+  "cta": "Faça seu primeiro loop hoje",
+  "more_t": "Mais apps do mesmo desenvolvedor",
+  "more_site": "Site",
+  "more_apps": [
+   "Um calendário de área de trabalho do Windows, onde você quiser",
+   "Amiguinhos que andam sobre suas janelas e ícones",
+   "Um protetor de tela que derrete, quebra e inunda a tela que você deixou"
+  ],
+  "free_code": "Código grátis (enquanto durar)",
+  "press": "Imprensa",
+  "listen_t": "Músicas feitas no Loop Mixer",
+  "listen_sub": "Músicas de demonstração com três dos 12 conjuntos de sons. Toque para ouvir.",
+  "play_l": "Tocar",
+  "pause_l": "Pausar",
+  "hero_listen": "Ouvir uma música de demonstração",
+  "gallery_t": "Por dentro do app",
+  "inside_t": "O que tem no app",
+  "inside": [
+   [
+    "Marcar",
+    "componha tocando nos quadros. \"Preencher pra mim\" e \"Mudar um pouco\" ajudam a começar."
+   ],
+   [
+    "Tocar",
+    "use pads, teclas ou o teclado e grave no tempo dentro da grade."
+   ],
+   [
+    "Meus sons",
+    "grave até 2 segundos (uma xícara, sua voz) e use como instrumento ou bateria."
+   ],
+   [
+    "Batida com a boca",
+    "faça beatbox e vira uma batida."
+   ],
+   [
+    "Ajuste o som",
+    "corte, inverta, dê ambiência ou use efeitos como robô e caverna."
+   ],
+   [
+    "Monte",
+    "12 conjuntos de sons, partes A–D, até 4 compassos, acordes e jeitos de tocar, velocidade e compasso (4/4, 3/4, 6/8)."
+   ]
+  ]
+ }
+}
