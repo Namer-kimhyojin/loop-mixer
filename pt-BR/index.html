@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop Mixer - O brinquedo musical para todos</title>
+<meta name="description" content="Toque nos quadros, crie batidas e grave seus sons. Faça uma música sem saber música.">
+<meta name="theme-color" content="#07070B">
+<link rel="canonical" href="https://namer-kimhyojin.github.io/loop-mixer/pt-BR/">
+<link rel="alternate" hreflang="en" href="https://namer-kimhyojin.github.io/loop-mixer/">
+<link rel="alternate" hreflang="ko" href="https://namer-kimhyojin.github.io/loop-mixer/ko/">
+<link rel="alternate" hreflang="ja" href="https://namer-kimhyojin.github.io/loop-mixer/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://namer-kimhyojin.github.io/loop-mixer/zh-Hans/">
+<link rel="alternate" hreflang="de" href="https://namer-kimhyojin.github.io/loop-mixer/de/">
+<link rel="alternate" hreflang="fr" href="https://namer-kimhyojin.github.io/loop-mixer/fr/">
+<link rel="alternate" hreflang="es" href="https://namer-kimhyojin.github.io/loop-mixer/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://namer-kimhyojin.github.io/loop-mixer/pt-BR/">
+<link rel="alternate" hreflang="x-default" href="https://namer-kimhyojin.github.io/loop-mixer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loop Mixer">
+<meta property="og:title" content="Loop Mixer - O brinquedo musical para todos">
+<meta property="og:description" content="Toque nos quadros, crie batidas e grave seus sons. Faça uma música sem saber música.">
+<meta property="og:url" content="https://namer-kimhyojin.github.io/loop-mixer/pt-BR/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://namer-kimhyojin.github.io/loop-mixer/img/og/pt-BR.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Toque nos quadros e crie sua batida">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Loop Mixer", "description": "Toque nos quadros, crie batidas e grave seus sons. Faça uma música sem saber música.", "url": "https://namer-kimhyojin.github.io/loop-mixer/pt-BR/", "inLanguage": "pt-BR", "image": "https://namer-kimhyojin.github.io/loop-mixer/img/og/pt-BR.png", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows", "downloadUrl": "https://apps.microsoft.com/detail/9NJWJKKV7HK5", "installUrl": "https://apps.microsoft.com/detail/9NJWJKKV7HK5"}</script>
+<style>
+@font-face{font-family:"Barlow SC";src:url("../fonts/BarlowSemiCondensed-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Barlow SC";src:url("../fonts/BarlowSemiCondensed-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--black:#07070B;--unlit:#101017;--hi:#1A1A24;--line:#22222E;--text:#EDEAF2;--text2:#A3A0B4;--text3:#85829A;--hot:#FFF6E8;--amber:#FFB627;
+--font:"Barlow SC","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Yu Gothic","Hiragino Sans","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html:lang(ja){--font:"Barlow SC","Yu Gothic UI","Yu Gothic","Hiragino Sans","Noto Sans JP","Meiryo",system-ui,sans-serif}
+html:lang(zh-Hans){--font:"Barlow SC","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+html:lang(ko){--font:"Barlow SC","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+html{background:var(--black);color:var(--text);font:500 18px/1.45 var(--font);-webkit-text-size-adjust:100%;scrollbar-color:var(--line) var(--black)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+::selection{background:var(--amber);color:var(--black)}
+a{color:var(--text);text-decoration-color:var(--text3);text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--amber)}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+header,footer,main{width:100%;max-width:1360px;margin:0 auto;padding:0 28px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
+.mark{white-space:nowrap;display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;text-decoration:none;color:var(--text)}
+.mark svg{width:32px;height:32px}
+.lang{display:flex;align-items:center;gap:8px;color:var(--text3);font-size:16px}
+select{font:inherit;color:var(--text);background:var(--unlit);border:1px solid var(--line);border-radius:4px;padding:7px 10px}
+select:hover{background:var(--hi)}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:36px;padding-bottom:36px;color:var(--text3);font-size:16px;margin-top:auto}
+footer a{color:var(--text2)}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"head screen" "wall screen" "get screen";grid-template-rows:auto auto 1fr;column-gap:56px;align-items:start;padding-top:28px;padding-bottom:28px}
+.head{grid-area:head}.walls{grid-area:wall}.gets{grid-area:get}.screen{grid-area:screen}
+:lang(ko) body{word-break:keep-all}
+:lang(ja) body,:lang(zh-Hans) body{line-break:strict}
+:lang(ja) body{word-break:auto-phrase}
+h1{font-weight:700;font-size:clamp(34px,3.9vw,52px);line-height:1.08;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance;max-width:22ch}
+:lang(ja) h1,:lang(zh-Hans) h1,:lang(ko) h1{max-width:12em}
+.promise{font-size:19px;color:var(--text2);margin:0 0 24px;max-width:44ch;text-wrap:balance}
+.wall{display:grid;grid-template-columns:max-content 1fr 1fr;gap:10px}
+.row{display:contents}
+.rowname{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--text3);padding-right:6px}
+.rowname i{width:10px;height:10px;border-radius:2px;background:var(--c);flex:none}
+.pad{font:inherit;font-size:17px;line-height:1.3;text-align:left;color:var(--text2);background-color:var(--unlit);border:1px solid var(--line);border-radius:4px;
+  min-height:82px;padding:11px 14px;cursor:pointer;display:flex;align-items:flex-end;
+  background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1.3px);background-size:6px 6px;
+  transition:background-color .12s ease-out,color .12s ease-out,box-shadow .2s cubic-bezier(.16,1,.3,1),transform .12s ease-out}
+.pad:hover{background-color:var(--hi);color:var(--text);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 70%,transparent)}
+.pad:active{transform:scale(.97)}
+.pad[aria-pressed=true]{background-image:radial-gradient(rgba(7,7,11,.16) 1px,transparent 1.3px);background-color:var(--c);border-color:var(--c);color:var(--black);font-weight:700;box-shadow:0 10px 34px -6px var(--spill)}
+.hint{color:var(--text3);font-size:16px;margin:12px 0 0}
+.get{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.buy{display:inline-flex;align-items:center;gap:12px;background:var(--amber);color:var(--black);font-weight:700;font-size:19px;text-decoration:none;
+  border-radius:4px;padding:14px 22px;box-shadow:0 10px 34px -8px rgba(255,182,39,.55);transition:box-shadow .2s ease-out,transform .12s ease-out}
+.buy:hover{box-shadow:0 14px 44px -6px rgba(255,182,39,.7)}
+.buy:active{transform:translateY(1px)}
+.buy svg{width:20px;height:20px;flex:none}
+.soon{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:4px;padding:13px 18px;color:var(--text3);font-size:17px}
+.soon b{color:var(--text2);font-weight:700}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin:22px 0 0;padding:0;list-style:none;color:var(--text3);font-size:16px}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:6px;height:6px;border-radius:1px;background:var(--text3)}
+.screen{margin:0;position:sticky;top:24px}
+.frame{position:relative;aspect-ratio:16/9;background:var(--unlit);border:1px solid var(--line);border-radius:4px;overflow:hidden;
+  box-shadow:0 20px 60px -20px var(--spill);transition:box-shadow .3s ease-out}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .18s ease-out}
+.frame img.out{opacity:0}
+figcaption{margin-top:16px}
+figcaption strong{display:block;color:var(--hot);font-weight:700;font-size:25px;line-height:1.2}
+figcaption span{display:block;color:var(--text2);margin-top:4px}
+/* sections below the hero */
+.band{padding-top:80px}
+h2{font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1;margin:0 0 24px;letter-spacing:-.01em}
+.cards{display:grid;gap:14px;list-style:none;margin:0;padding:0}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr));counter-reset:step}
+.who{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cards li{background-color:var(--unlit);border:1px solid var(--line);border-top:3px solid var(--c);border-radius:4px;padding:20px 22px;
+  background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1.3px);background-size:6px 6px}
+.cards b{display:block;color:var(--hot);font-size:22px;line-height:1.2;margin-bottom:6px}
+.cards p{margin:0;color:var(--text2)}
+.steps li::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:block;color:var(--c);font-weight:700;font-size:16px;margin-bottom:10px}
+.faq{max-width:900px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:19px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--amber);flex:none}
+.faq details[open] summary::after{content:"\2013"}
+.faq summary:hover{color:var(--hot)}
+.faq p{margin:0 0 18px;color:var(--text2);max-width:70ch}
+.final{text-align:center;padding-bottom:16px}
+.final .get{justify-content:center;margin-top:0}
+@media (max-width:900px){
+  .band{padding-top:56px}
+  .steps{grid-template-columns:1fr}
+  .who{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{grid-template-columns:1fr;grid-template-areas:"head" "screen" "wall" "get";grid-template-rows:auto;row-gap:12px;padding-top:0}
+  .promise{margin-bottom:0}.get{margin-top:0}
+  .screen{position:static}
+  .pad{min-height:76px;font-size:16px}
+}
+@media (max-width:480px){
+  .who{grid-template-columns:1fr}
+  .band{padding-top:44px}
+  .cards b{font-size:19px}
+  .faq summary{font-size:17px}
+  header,footer,main{padding-left:16px;padding-right:16px}
+  header{padding-top:14px;padding-bottom:10px}
+  h1{font-size:25px;margin-bottom:4px;max-width:none}
+  .promise{font-size:16px}
+  figcaption{margin-top:6px}figcaption strong{font-size:16px}
+  .wall{gap:8px}
+  .rowname{font-size:14px;gap:6px;padding-right:0}.rowname i{width:8px;height:8px}
+  #langlabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .pad{min-height:50px;font-size:13.5px;line-height:1.2;padding:6px 9px}
+  .hint{display:none}
+  .buy{padding:13px 18px;font-size:18px}
+  .soon{padding:12px 14px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><a class="mark" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="#FF5A36"/><rect x="6" y="14" width="20" height="6" rx="2" fill="#19D3C5"/><rect x="9" y="8" width="14" height="5" rx="2" fill="#9B6BFF"/><rect x="12" y="3" width="8" height="4" rx="1" fill="#FFB627"/></svg><span>Loop Mixer</span></a>
+<label class="lang"><span id="langlabel">Idioma</span><select id="lang" aria-labelledby="langlabel"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option><option value="zh-Hans">简体中文</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="es">Español</option><option value="pt-BR" selected>Português (Brasil)</option></select></label></header>
+<main>
+<section class="hero">
+<div class="head"><h1>Sua música com os seus próprios sons</h1>
+<p class="promise">Toque nos quadros, crie batidas e grave seus sons. Faça uma música sem saber música.</p></div>
+<div class="walls"><div class="wall"><div class="row" style="--c:#FF5A36;--spill:rgba(255,90,54,.5)"><div class="rowname"><i></i><span>Criar</span></div><button class="pad" type="button" data-f="0" data-s="0" aria-pressed="true" aria-controls="screen">Batida, baixo, acordes e melodia quadro a quadro</button><button class="pad" type="button" data-f="3" data-s="0" aria-pressed="false" aria-controls="screen">Transforme beatbox em um padrão de bateria</button></div><div class="row" style="--c:#19D3C5;--spill:rgba(25,211,197,.5)"><div class="rowname"><i></i><span>Meu som</span></div><button class="pad" type="button" data-f="2" data-s="2" aria-pressed="false" aria-controls="screen">Grave qualquer som e toque como instrumento nos pads e teclas</button><button class="pad" type="button" data-f="1" data-s="2" aria-pressed="false" aria-controls="screen">Grave no tempo o que tocar em pads, teclas ou teclado</button></div><div class="row" style="--c:#9B6BFF;--spill:rgba(155,107,255,.5)"><div class="rowname"><i></i><span>Instrumentos</span></div><button class="pad" type="button" data-f="6" data-s="5" aria-pressed="false" aria-controls="screen">14 instrumentos, de um piano de cauda gravado a marimba, metais e coral</button><button class="pad" type="button" data-f="4" data-s="3" aria-pressed="false" aria-controls="screen">12 conjuntos de sons, partes A⁠–⁠D, até 4 compassos</button></div><div class="row" style="--c:#FFB627;--spill:rgba(255,182,39,.5)"><div class="rowname"><i></i><span>Guardar</span></div><button class="pad" type="button" data-f="5" data-s="4" aria-pressed="false" aria-controls="screen">Salve em M4A, FLAC ou WAV e compartilhe o projeto</button><button class="pad" type="button" data-f="7" data-s="1" aria-pressed="false" aria-controls="screen">Totalmente offline. Sem conta, sem anúncios, sem compras</button></div></div>
+<p class="hint">Toque em um pad para vê-lo no app</p></div>
+<div class="gets"><div class="get"><a class="buy" href="https://apps.microsoft.com/detail/9NJWJKKV7HK5"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg><span>Baixar na Microsoft Store</span></a>
+<span class="soon"><b>Google Play</b><span>Em breve</span></span></div>
+<ul class="facts"><li>Uma compra. Sem anúncios nem contas</li><li>Funciona offline</li><li>Windows (x64, ARM64). Android em breve</li></ul></div>
+<figure class="screen" id="screen" style="--spill:rgba(255,90,54,.5)">
+<div class="frame"><img id="shot" src="../img/pt-BR_1.webp" width="1600" height="900" alt="Toque nos quadros e crie sua batida"></div>
+<figcaption><strong id="cap">Toque nos quadros e crie sua batida</strong></figcaption>
+</figure>
+</section>
+<section class="band" aria-labelledby="h-how"><h2 id="h-how">Como funciona</h2><ol class="cards steps"><li style="--c:#FF5A36"><b>Toque</b><p>Toque nos quadros da grade. Batida, baixo, acordes e melodia se encaixam.</p></li><li style="--c:#19D3C5"><b>Grave</b><p>Grave sua voz, uma palma ou qualquer som e toque nos pads e teclas.</p></li><li style="--c:#FFB627"><b>Salve</b><p>Salve a música em M4A, FLAC ou WAV, ou compartilhe o projeto.</p></li></ol></section>
+<section class="band" aria-labelledby="h-who"><h2 id="h-who">Para quem</h2><ul class="cards who"><li style="--c:#FF5A36"><b>Quem está começando</b><p>Sem teoria, nada para aprender antes. Tudo o que você toca combina.</p></li><li style="--c:#19D3C5"><b>Crianças e famílias</b><p>Toque, ouça e ria. Sem anúncios nem compras no app.</p></li><li style="--c:#9B6BFF"><b>Salas de aula</b><p>Funciona offline. Sem contas e sem coleta de dados.</p></li><li style="--c:#FFB627"><b>Beatboxers</b><p>Transforme beatbox em um padrão de bateria e construa em cima.</p></li></ul></section>
+<section class="band faq" aria-labelledby="h-faq"><h2 id="h-faq">Perguntas</h2><details><summary>Preciso saber música?</summary><p>Não. As melodias sempre combinam, toque o que tocar, então dá para começar na hora.</p></details><details><summary>Precisa de internet?</summary><p>Não. O Loop Mixer funciona totalmente offline e nunca se conecta à internet.</p></details><details><summary>Tem anúncios, contas ou compras no app?</summary><p>Nada disso. Você compra uma vez na Microsoft Store e pronto.</p></details><details><summary>Em quais aparelhos funciona?</summary><p>Em PCs com Windows e processador x64 ou ARM64. Funciona com toque, mouse e teclado. Android em breve.</p></details><details><summary>O que acontece com minhas gravações?</summary><p>Ficam no seu aparelho. Nada é enviado. Os arquivos só saem quando você toca em Compartilhar. Detalhes na <a href="../privacy/?lang=pt-BR">política de privacidade</a>.</p></details><details><summary>O que posso salvar?</summary><p>Músicas prontas em M4A, FLAC ou WAV, e um projeto (.loopmix) para abrir de novo ou compartilhar.</p></details><details><summary>Onde consigo ajuda?</summary><p>Abra uma issue no <a href="https://github.com/namer-kimhyojin/loop-mixer/issues">GitHub</a>. Lemos todas.</p></details></section>
+<section class="band final" aria-labelledby="h-cta"><h2 id="h-cta">Faça seu primeiro loop hoje</h2><div class="get"><a class="buy" href="https://apps.microsoft.com/detail/9NJWJKKV7HK5"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg><span>Baixar na Microsoft Store</span></a>
+<span class="soon"><b>Google Play</b><span>Em breve</span></span></div></section>
+</main>
+<footer><a href="../privacy/?lang=pt-BR">Privacidade</a><a href="../licenses/?lang=pt-BR">Licenças</a><a href="https://github.com/namer-kimhyojin/loop-mixer/issues">Suporte</a><span>© 2026 Loop Mixer</span></footer>
+<script>
+const LANG="pt-BR",UP="../",C={"caps": ["Toque nos quadros e crie sua batida", "Melodias que sempre combinam", "Toque nos pads e grave na grade", "Escolha sons em 12 conjuntos", "Salve e compartilhe sua música"], "padcap": {"2": "Seu som vira instrumento", "6": "Escolha entre 14 instrumentos"}},$=id=>document.getElementById(id);
+$('lang').addEventListener('change',e=>{const v=e.target.value;try{localStorage.setItem('lm-lang',v)}catch(x){}location.href=UP+(v==='en'?'':v+'/')});
+function show(btn){document.querySelectorAll('.pad').forEach(p=>p.setAttribute('aria-pressed',String(p===btn)));
+ const f=+btn.dataset.f,s=+btn.dataset.s,t=C.padcap[f]||C.caps[s];
+ $('screen').style.setProperty('--spill',btn.closest('.row').style.getPropertyValue('--spill'));
+ $('cap').textContent=t;const img=$('shot'),src=`${UP}img/${LANG}_${s+1}.webp`;img.alt=t;
+ if(img.getAttribute('src')!==src){img.classList.add('out');const n=new Image();n.src=src;
+  n.decode().catch(()=>{}).then(()=>{img.src=src;img.classList.remove('out')})}}
+document.querySelectorAll('.pad').forEach(p=>p.addEventListener('click',()=>show(p)));
+for(let i=2;i<=6;i++){const p=new Image();p.src=`${UP}img/${LANG}_${i}.webp`}
+</script>
+</body>
+</html>

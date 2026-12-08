@@ -1,0 +1,192 @@
+#!/usr/bin/env python3
+"""Build the Loop Mixer site: one static page per language.
+
+Edit src/strings.json (text) or src/site.css (style), then run:
+
+    python tools/build.py
+
+It writes index.html (English), <lang>/index.html for the other languages,
+sitemap.xml, and the share images in img/og/ (needs Pillow for those).
+"""
+import html
+import json
+import pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = "https://namer-kimhyojin.github.io/loop-mixer/"
+STORE = "https://apps.microsoft.com/detail/9NJWJKKV7HK5"
+GITHUB = "https://github.com/namer-kimhyojin/loop-mixer/issues"
+LANGS = ["en", "ko", "ja", "zh-Hans", "de", "fr", "es", "pt-BR"]
+NAMES = {"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "de": "Deutsch",
+         "fr": "Français", "es": "Español", "pt-BR": "Português (Brasil)"}
+OG_LOCALE = {"en": "en_US", "ko": "ko_KR", "ja": "ja_JP", "zh-Hans": "zh_CN", "de": "de_DE",
+             "fr": "fr_FR", "es": "es_ES", "pt-BR": "pt_BR"}
+ROWS = [("#FF5A36", "rgba(255,90,54,.5)"), ("#19D3C5", "rgba(25,211,197,.5)"),
+        ("#9B6BFF", "rgba(155,107,255,.5)"), ("#FFB627", "rgba(255,182,39,.5)")]
+# (feature index, screenshot index) for the two pads in each row
+PADS = [[(0, 0), (3, 0)], [(2, 2), (1, 2)], [(6, 5), (4, 3)], [(5, 4), (7, 1)]]
+STEP_COLORS = ["#FF5A36", "#19D3C5", "#FFB627"]
+WHO_COLORS = ["#FF5A36", "#19D3C5", "#9B6BFF", "#FFB627"]
+LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="#FF5A36"/>'
+        '<rect x="6" y="14" width="20" height="6" rx="2" fill="#19D3C5"/><rect x="9" y="8" width="14" height="5" rx="2" fill="#9B6BFF"/>'
+        '<rect x="12" y="3" width="8" height="4" rx="1" fill="#FFB627"/></svg>')
+WIN = ('<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/>'
+       '<rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/>'
+       '<rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg>')
+
+e = html.escape
+
+
+def url(lang):
+    return SITE if lang == "en" else f"{SITE}{lang}/"
+
+
+def get_buttons(d):
+    return (f'<div class="get"><a class="buy" href="{STORE}">{WIN}<span>{e(d["store"])}</span></a>\n'
+            f'<span class="soon"><b>{e(d["play"])}</b><span>{e(d["soon"])}</span></span></div>')
+
+
+def page(lang, d, css):
+    up = "" if lang == "en" else "../"
+    q = "" if lang == "en" else f"?lang={lang}"
+    alts = "\n".join(f'<link rel="alternate" hreflang="{l}" href="{url(l)}">' for l in LANGS)
+    ld = json.dumps({
+        "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Loop Mixer",
+        "description": d["short"], "url": url(lang), "inLanguage": lang, "image": f"{SITE}img/og/{lang}.png",
+        "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows",
+        "downloadUrl": STORE, "installUrl": STORE,
+    }, ensure_ascii=False)
+
+    rows = []
+    for r, (c, spill) in enumerate(ROWS):
+        pads = "".join(
+            f'<button class="pad" type="button" data-f="{f}" data-s="{s}" aria-pressed="{"true" if (r, i) == (0, 0) else "false"}" '
+            f'aria-controls="screen">{e(d["feats"][f])}</button>' for i, (f, s) in enumerate(PADS[r]))
+        rows.append(f'<div class="row" style="--c:{c};--spill:{spill}"><div class="rowname"><i></i><span>{e(d["rows"][r])}</span></div>{pads}</div>')
+
+    steps = "".join(f'<li style="--c:{c}"><b>{e(t)}</b><p>{e(p)}</p></li>' for c, (t, p) in zip(STEP_COLORS, d["how"]))
+    who = "".join(f'<li style="--c:{c}"><b>{e(t)}</b><p>{e(p)}</p></li>' for c, (t, p) in zip(WHO_COLORS, d["who"]))
+    links = {"privacy": f'<a href="{up}privacy/{q}">{e(d["faq_privacy"])}</a>',
+             "github": f'<a href="{GITHUB}">GitHub</a>'}
+    faq = "".join(f'<details><summary>{e(qq)}</summary><p>{e(a).replace("{privacy}", links["privacy"]).replace("{github}", links["github"])}</p></details>'
+                  for qq, a in d["faq"])
+    facts = "".join(f"<li>{e(x)}</li>" for x in d["facts"])
+    opts = "".join(f'<option value="{l}"{" selected" if l == lang else ""}>{NAMES[l]}</option>' for l in LANGS)
+    js_data = json.dumps({"caps": d["caps"], "padcap": d["padcap"]}, ensure_ascii=False)
+
+    # Only the English root page sends visitors on to their own language.
+    redirect = "" if lang != "en" else f"""<script>(function(){{var L={json.dumps(LANGS)},t;try{{var q=new URLSearchParams(location.search).get('lang');
+if(q){{if(q!=='en'&&L.indexOf(q)>=0)location.replace(q+'/'+location.hash);return}}
+t=localStorage.getItem('lm-lang');if(!t){{var n=navigator.languages||[navigator.language];for(var i=0;i<n.length;i++){{var s=(n[i]||'').toLowerCase(),b=s.split('-')[0];
+if(s.indexOf('zh')===0){{t='zh-Hans';break}}if(s.indexOf('pt')===0){{t='pt-BR';break}}for(var j=0;j<L.length;j++)if(L[j].toLowerCase()===b){{t=L[j];break}}if(t)break}}}}
+if(t&&t!=='en'&&L.indexOf(t)>=0)location.replace(t+'/'+location.hash)}}catch(x){{}}}})()</script>
+"""
+    return f"""<!doctype html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{redirect}<title>{e(d["title"])}</title>
+<meta name="description" content="{e(d["short"])}">
+<meta name="theme-color" content="#07070B">
+<link rel="canonical" href="{url(lang)}">
+{alts}
+<link rel="alternate" hreflang="x-default" href="{SITE}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Loop Mixer">
+<meta property="og:title" content="{e(d["title"])}">
+<meta property="og:description" content="{e(d["short"])}">
+<meta property="og:url" content="{url(lang)}">
+<meta property="og:locale" content="{OG_LOCALE[lang]}">
+<meta property="og:image" content="{SITE}img/og/{lang}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(d["caps"][0])}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{up}icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
+<script type="application/ld+json">{ld}</script>
+<style>
+{css.replace('url("fonts/', f'url("{up}fonts/')}</style>
+</head>
+<body>
+<header><a class="mark" href="./">{LOGO}<span>Loop Mixer</span></a>
+<label class="lang"><span id="langlabel">{e(d["lang"])}</span><select id="lang" aria-labelledby="langlabel">{opts}</select></label></header>
+<main>
+<section class="hero">
+<div class="head"><h1>{e(d["headline"])}</h1>
+<p class="promise">{e(d["short"])}</p></div>
+<div class="walls"><div class="wall">{"".join(rows)}</div>
+<p class="hint">{e(d["hint"])}</p></div>
+<div class="gets">{get_buttons(d)}
+<ul class="facts">{facts}</ul></div>
+<figure class="screen" id="screen" style="--spill:rgba(255,90,54,.5)">
+<div class="frame"><img id="shot" src="{up}img/{lang}_1.webp" width="1600" height="900" alt="{e(d["caps"][0])}"></div>
+<figcaption><strong id="cap">{e(d["caps"][0])}</strong></figcaption>
+</figure>
+</section>
+<section class="band" aria-labelledby="h-how"><h2 id="h-how">{e(d["how_t"])}</h2><ol class="cards steps">{steps}</ol></section>
+<section class="band" aria-labelledby="h-who"><h2 id="h-who">{e(d["who_t"])}</h2><ul class="cards who">{who}</ul></section>
+<section class="band faq" aria-labelledby="h-faq"><h2 id="h-faq">{e(d["faq_t"])}</h2>{faq}</section>
+<section class="band final" aria-labelledby="h-cta"><h2 id="h-cta">{e(d["cta"])}</h2>{get_buttons(d)}</section>
+</main>
+<footer><a href="{up}privacy/{q}">{e(d["privacy"])}</a><a href="{up}licenses/{q}">{e(d["licences"])}</a><a href="{GITHUB}">{e(d["support"])}</a><span>© 2026 Loop Mixer</span></footer>
+<script>
+const LANG={json.dumps(lang)},UP={json.dumps(up)},C={js_data},$=id=>document.getElementById(id);
+$('lang').addEventListener('change',e=>{{const v=e.target.value;try{{localStorage.setItem('lm-lang',v)}}catch(x){{}}location.href=UP+(v==='en'?'':v+'/')}});
+function show(btn){{document.querySelectorAll('.pad').forEach(p=>p.setAttribute('aria-pressed',String(p===btn)));
+ const f=+btn.dataset.f,s=+btn.dataset.s,t=C.padcap[f]||C.caps[s];
+ $('screen').style.setProperty('--spill',btn.closest('.row').style.getPropertyValue('--spill'));
+ $('cap').textContent=t;const img=$('shot'),src=`${{UP}}img/${{LANG}}_${{s+1}}.webp`;img.alt=t;
+ if(img.getAttribute('src')!==src){{img.classList.add('out');const n=new Image();n.src=src;
+  n.decode().catch(()=>{{}}).then(()=>{{img.src=src;img.classList.remove('out')}})}}}}
+document.querySelectorAll('.pad').forEach(p=>p.addEventListener('click',()=>show(p)));
+for(let i=2;i<=6;i++){{const p=new Image();p.src=`${{UP}}img/${{LANG}}_${{i}}.webp`}}
+</script>
+</body>
+</html>
+"""
+
+
+def sitemap():
+    def entry(loc, alts):
+        a = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{u}"/>' for l, u in alts)
+        return f"<url><loc>{loc}</loc>{a}</url>"
+    alts = [(l, url(l)) for l in LANGS] + [("x-default", SITE)]
+    items = [entry(url(l), alts) for l in LANGS] + [entry(f"{SITE}{p}/", []) for p in ("privacy", "licenses")]
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            + "\n".join(items) + "\n</urlset>\n")
+
+
+def og_images():
+    try:
+        from PIL import Image
+    except ImportError:
+        print("Pillow not installed: share images skipped")
+        return
+    out = ROOT / "img" / "og"
+    out.mkdir(exist_ok=True)
+    for l in LANGS:
+        im = Image.open(ROOT / "img" / f"{l}_1.webp").convert("RGB")
+        w = 1200
+        h = round(im.height * w / im.width)
+        im = im.resize((w, h), Image.LANCZOS)
+        top = (h - 630) // 2
+        im.crop((0, top, w, top + 630)).save(out / f"{l}.png", optimize=True)
+
+
+def main():
+    strings = json.loads((ROOT / "src" / "strings.json").read_text(encoding="utf-8"))
+    css = (ROOT / "src" / "site.css").read_text(encoding="utf-8")
+    for l in LANGS:
+        dest = ROOT / "index.html" if l == "en" else ROOT / l / "index.html"
+        dest.parent.mkdir(exist_ok=True)
+        dest.write_text(page(l, strings[l], css), encoding="utf-8", newline="\n")
+    (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8", newline="\n")
+    og_images()
+    print("built", ", ".join(LANGS))
+
+
+if __name__ == "__main__":
+    main()
