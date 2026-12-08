@@ -1,2 +1,15 @@
-# loop-mixer
-Loop Mixer - support and privacy policy
+# Loop Mixer
+
+Make your own song without knowing music: tap squares to build a beat, record any sound and play it as an instrument, pick from 14 instruments, and save the song as a file. Works offline.
+
+- Website: https://namer-kimhyojin.github.io/loop-mixer/
+- Microsoft Store: https://apps.microsoft.com/detail/9NJWJKKV7HK5
+- Google Play: coming soon
+- Privacy policy: https://namer-kimhyojin.github.io/loop-mixer/privacy/
+- Licences: https://namer-kimhyojin.github.io/loop-mixer/licenses/
+
+## Support
+
+Questions and bug reports: open an [issue](https://github.com/namer-kimhyojin/loop-mixer/issues).
+
+This repository holds the website only. The app itself is not open source.

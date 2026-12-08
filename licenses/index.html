@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop Mixer licences</title>
+<meta name="description" content="Open-source licences used by Loop Mixer">
+<meta name="theme-color" content="#07070B">
+<meta property="og:title" content="Loop Mixer">
+<meta property="og:description" content="Open-source licences used by Loop Mixer">
+<meta property="og:image" content="https://namer-kimhyojin.github.io/loop-mixer/img/en_1.webp">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Barlow SC";src:url("../fonts/BarlowSemiCondensed-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Barlow SC";src:url("../fonts/BarlowSemiCondensed-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--black:#07070B;--unlit:#101017;--hi:#1A1A24;--line:#22222E;--text:#EDEAF2;--text2:#A3A0B4;--text3:#85829A;--hot:#FFF6E8;--amber:#FFB627;
+--font:"Barlow SC","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Yu Gothic","Hiragino Sans","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html:lang(ja){--font:"Barlow SC","Yu Gothic UI","Yu Gothic","Hiragino Sans","Noto Sans JP","Meiryo",system-ui,sans-serif}
+html:lang(zh-Hans){--font:"Barlow SC","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+html:lang(ko){--font:"Barlow SC","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+html{background:var(--black);color:var(--text);font:500 18px/1.45 var(--font);-webkit-text-size-adjust:100%;scrollbar-color:var(--line) var(--black)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+::selection{background:var(--amber);color:var(--black)}
+a{color:var(--text);text-decoration-color:var(--text3);text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--amber)}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+header,footer,main{width:100%;max-width:1360px;margin:0 auto;padding:0 28px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
+.mark{white-space:nowrap;display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;text-decoration:none;color:var(--text)}
+.mark svg{width:32px;height:32px}
+.lang{display:flex;align-items:center;gap:8px;color:var(--text3);font-size:16px}
+select{font:inherit;color:var(--text);background:var(--unlit);border:1px solid var(--line);border-radius:4px;padding:7px 10px}
+select:hover{background:var(--hi)}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:36px;padding-bottom:36px;color:var(--text3);font-size:16px;margin-top:auto}
+footer a{color:var(--text2)}
+
+main{padding-top:20px;padding-bottom:20px}
+article{max-width:68ch}
+h1{font-weight:700;font-size:clamp(32px,4vw,46px);line-height:1.1;margin:0 0 8px}
+.date{color:var(--text3);margin:0 0 28px}
+.lead{font-size:21px;color:var(--text);margin:0 0 36px}
+h2{font-weight:700;font-size:23px;margin:36px 0 8px}
+article p{color:var(--text2);margin:0}
+.back{display:inline-block;margin-top:44px}
+pre{white-space:pre-wrap;word-break:break-word;font:14px/1.5 ui-monospace,Consolas,monospace;color:var(--text2);background:var(--unlit);border:1px solid var(--line);border-radius:4px;padding:22px;margin:0 0 28px}
+</style>
+</head>
+<body>
+<header><a class="mark" href="../" data-keep><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="#FF5A36"/><rect x="6" y="14" width="20" height="6" rx="2" fill="#19D3C5"/><rect x="9" y="8" width="14" height="5" rx="2" fill="#9B6BFF"/><rect x="12" y="3" width="8" height="4" rx="1" fill="#FFB627"/></svg><span>Loop Mixer</span></a>
+<label class="lang"><span id="langlabel">Language</span><select id="lang" aria-labelledby="langlabel"></select></label></header>
+<main><article style="max-width:none"><h1>Licences</h1><p class="date">Loop Mixer is built with the open-source software and fonts below, and plays piano recordings from the Salamander Grand Piano. These texts are also inside the app (Settings → Licences).</p>
+<pre>Loop Mixer - third-party notices
+==============================
+
+Loop Mixer is built with the open-source Rust crates listed below. Each is used
+under the license shown (for dual-licensed crates, under MIT or Apache-2.0).
+All sounds in Loop Mixer are synthesized by the app&#x27;s own code, except the
+piano, which is recorded (see Notes).
+
+Notes
+- Piano: &quot;Salamander Grand Piano V3&quot; by Alexander Holm
+  (https://archive.org/details/SalamanderGrandPianoV3), licensed under
+  Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/).
+  Changes: one velocity layer, 21 notes from C2 to C7, trimmed to 1.6-3 s with a
+  fade-out, mixed to mono and resampled to 32 kHz.
+- audio_thread_priority is licensed under MPL-2.0. It is used unmodified;
+  its source code is available at https://github.com/mozilla/audio_thread_priority
+  and the license text at https://mozilla.org/MPL/2.0/.
+- self_cell is used under Apache-2.0 (it is dual-licensed Apache-2.0 OR GPL-2.0).
+- Fonts: Barlow Semi Condensed (SIL Open Font License 1.1) and, through
+  epaint_default_fonts, Ubuntu Light (Ubuntu Font Licence 1.0), Hack (MIT),
+  Noto Emoji (SIL Open Font License 1.1) and emoji-icon-font (MIT). Their
+  licences are reproduced in full in &quot;Loop Mixer - font licences&quot;, shown
+  after this notice in the app and shipped as FONT_LICENSES.txt.
+- winit is licensed under Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0
+- MIT license text: https://opensource.org/license/mit
+
+Crate | license | repository
+-----------------------------
+accesskit v0.25.2 | MIT OR Apache-2.0 | https://github.com/AccessKit/accesskit
+ahash v0.8.14 | MIT OR Apache-2.0 | https://github.com/tkaitchuck/ahash
+aho-corasick v1.1.5 | Unlicense OR MIT | https://github.com/BurntSushi/aho-corasick
+allocator-api2 v0.2.22 | MIT OR Apache-2.0 | https://github.com/zakarumych/allocator-api2
+annotate-snippets v0.12.18 | MIT OR Apache-2.0 | https://github.com/rust-lang/annotate-snippets-rs
+anstyle v1.0.14 | MIT OR Apache-2.0 | https://github.com/rust-cli/anstyle.git
+arc-swap v1.9.5 | MIT OR Apache-2.0 | https://github.com/vorner/arc-swap
+arraydeque v0.5.1 | MIT/Apache-2.0 | https://github.com/andylokandy/arraydeque
+arrayvec v0.7.8 | MIT OR Apache-2.0 | https://github.com/bluss/arrayvec
+audio_thread_priority v0.35.1 | MPL-2.0 | https://github.com/padenot/audio_thread_priority
+base62 v2.2.6 | MIT | https://github.com/fbernier/base62
+base64 v0.23.1 | MIT OR Apache-2.0 | https://github.com/marshallpierce/rust-base64
+bit-set v0.10.0 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-set
+bit-vec v0.9.1 | Apache-2.0 OR MIT | https://github.com/contain-rs/bit-vec
+bitflags v1.3.2 | MIT/Apache-2.0 | https://github.com/bitflags/bitflags
+bitflags v2.13.2 | MIT OR Apache-2.0 | https://github.com/bitflags/bitflags
+block-buffer v0.10.4 | MIT OR Apache-2.0 | https://github.com/RustCrypto/utils
+bstr v1.14.0 | MIT OR Apache-2.0 | https://github.com/BurntSushi/bstr
+bytemuck v1.25.2 | Zlib OR Apache-2.0 OR MIT | https://github.com/Lokathor/bytemuck
+bytemuck_derive v1.12.1 | Zlib OR Apache-2.0 OR MIT | https://github.com/Lokathor/bytemuck
+byteorder v1.5.0 | Unlicense OR MIT | https://github.com/BurntSushi/byteorder
+cfg-if v1.0.5 | MIT OR Apache-2.0 | https://github.com/rust-lang/cfg-if
+codespan-reporting v0.13.1 | Apache-2.0 | https://github.com/brendanzab/codespan
+color v0.3.3 | Apache-2.0 OR MIT | https://github.com/linebender/color
+core_detect v1.0.0 | MIT/Apache-2.0 | https://github.com/thomcc/core_detect
+cpal v0.18.2 | Apache-2.0 | https://github.com/RustAudio/cpal
+crc v3.4.0 | MIT OR Apache-2.0 | https://github.com/mrhooray/crc-rs.git
+crc-catalog v2.5.0 | MIT OR Apache-2.0 | https://github.com/akhilles/crc-catalog.git
+crossbeam-deque v0.8.8 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam
+crossbeam-epoch v0.9.21 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam
+crossbeam-utils v0.8.23 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam
+crypto-common v0.1.7 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits
+cursor-icon v1.2.0 | MIT OR Apache-2.0 OR Zlib | https://github.com/rust-windowing/cursor-icon
+dasp_sample v0.11.0 | MIT OR Apache-2.0 | https://github.com/rustaudio/sample.git
+digest v0.10.7 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits
+document-features v0.2.12 | MIT OR Apache-2.0 | https://github.com/slint-ui/document-features
+dpi v0.1.2 | Apache-2.0 AND MIT | https://github.com/rust-windowing/winit
+ecolor v0.37.0 | MIT OR Apache-2.0 | https://github.com/emilk/egui
+egui v0.37.0 | MIT OR Apache-2.0 | https://github.com/emilk/egui
+egui-wgpu v0.37.0 | MIT OR Apache-2.0 | https://github.com/emilk/egui/tree/main/crates/egui-wgpu
+egui-winit v0.37.0 | MIT OR Apache-2.0 | https://github.com/emilk/egui/tree/main/crates/egui-winit
+either v1.19.0 | MIT OR Apache-2.0 | https://github.com/rayon-rs/either
+emath v0.37.0 | MIT OR Apache-2.0 | https://github.com/emilk/egui/tree/main/crates/emath
+encoding_rs v0.8.44 | (Apache-2.0 OR MIT) AND BSD-3-Clause | https://github.com/hsivonen/encoding_rs
+encoding_rs_io v0.1.8 | MIT OR Apache-2.0 | https://github.com/BurntSushi/encoding_rs_io
+epaint v0.37.0 | MIT OR Apache-2.0 | https://github.com/emilk/egui/tree/main/crates/epaint
+epaint_default_fonts v0.37.0 | (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0 | https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts
+equivalent v1.0.3 | Apache-2.0 OR MIT | https://github.com/indexmap-rs/equivalent
+euclid v0.22.14 | MIT OR Apache-2.0 | https://github.com/servo/euclid
+fearless_simd v0.4.1 | Apache-2.0 OR MIT | https://github.com/linebender/fearless_simd
+flacenc v0.5.1 | Apache-2.0 | https://github.com/yotarok/flacenc-rs/
+foldhash v0.2.0 | Zlib | https://github.com/orlp/foldhash
+font-types v0.12.7 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations
+generic-array v0.14.7 | MIT | https://github.com/fizyk20/generic-array.git
+glob v0.3.4 | MIT OR Apache-2.0 | https://github.com/rust-lang/glob
+globset v0.4.22 | Unlicense OR MIT | https://github.com/BurntSushi/ripgrep/tree/master/crates/globset
+globwalk v0.8.1 | MIT | https://github.com/gilnaa/globwalk
+gpu-allocator v0.28.0 | MIT OR Apache-2.0 | https://github.com/Traverse-Research/gpu-allocator
+granit-parser v1.3.0 | MIT OR Apache-2.0 | https://github.com/bourumir-wyngs/granit-parser
+guillotiere v0.7.0 | MIT/Apache-2.0 | https://github.com/nical/guillotiere
+half v2.7.1 | MIT OR Apache-2.0 | https://github.com/VoidStarKat/half-rs
+harfrust v0.12.0 | MIT | https://github.com/harfbuzz/harfrust
+hash32 v0.3.1 | MIT OR Apache-2.0 | https://github.com/japaric/hash32
+hashbrown v0.16.1 | MIT OR Apache-2.0 | https://github.com/rust-lang/hashbrown
+hashbrown v0.17.2 | MIT OR Apache-2.0 | https://github.com/rust-lang/hashbrown
+heapless v0.8.0 | MIT OR Apache-2.0 | https://github.com/rust-embedded/heapless
+hound v3.5.1 | Apache-2.0 | https://github.com/ruuda/hound
+ignore v0.4.35 | Unlicense OR MIT | https://github.com/BurntSushi/ripgrep/tree/master/crates/ignore
+indexmap v2.14.2 | Apache-2.0 OR MIT | https://github.com/indexmap-rs/indexmap
+itertools v0.11.0 | MIT OR Apache-2.0 | https://github.com/rust-itertools/itertools
+itertools v0.15.0 | MIT OR Apache-2.0 | https://github.com/rust-itertools/itertools
+itoa v1.0.19 | MIT OR Apache-2.0 | https://github.com/dtolnay/itoa
+kurbo v0.13.1 | Apache-2.0 OR MIT | https://github.com/linebender/kurbo
+libloading v0.8.9 | ISC | https://github.com/nagisa/rust_libloading/
+libm v0.2.16 | MIT | https://github.com/rust-lang/compiler-builtins
+linebender_resource_handle v0.1.1 | Apache-2.0 OR MIT | https://github.com/linebender/raw_resource_handle
+litrs v1.1.0 | MIT OR Apache-2.0 | https://github.com/LukasKalbertodt/litrs
+lock_api v0.4.14 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot
+log v0.4.35 | MIT OR Apache-2.0 | https://github.com/rust-lang/log
+md-5 v0.10.6 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes
+memchr v2.8.3 | Unlicense OR MIT | https://github.com/BurntSushi/memchr
+multiversion_no_op v1.0.0 | Apache-2.0 OR MIT | https://github.com/hsivonen/multiversion_no_op
+naga v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+naga-types v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+nohash-hasher v0.2.0 | Apache-2.0 OR MIT | https://github.com/paritytech/nohash-hasher
+normpath v1.5.2 | MIT OR Apache-2.0 | https://github.com/dylni/normpath
+num-traits v0.2.19 | MIT OR Apache-2.0 | https://github.com/rust-num/num-traits
+once_cell v1.21.4 | MIT OR Apache-2.0 | https://github.com/matklad/once_cell
+ordered-float v5.5.1 | MIT | https://github.com/reem/rust-ordered-float
+parking_lot v0.12.5 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot
+parking_lot_core v0.9.12 | MIT OR Apache-2.0 | https://github.com/Amanieu/parking_lot
+peniko v0.6.1 | Apache-2.0 OR MIT | https://github.com/linebender/peniko
+pin-project-lite v0.2.18 | Apache-2.0 OR MIT | https://github.com/taiki-e/pin-project-lite
+pollster v0.4.0 | Apache-2.0/MIT | https://github.com/zesterer/pollster
+polycool v0.4.0 | MIT OR Apache-2.0 | https://github.com/linebender/kurbo
+presser v0.3.1 | MIT OR Apache-2.0 | https://github.com/EmbarkStudios/presser
+proc-macro2 v1.0.107 | MIT OR Apache-2.0 | https://github.com/dtolnay/proc-macro2
+profiling v1.0.18 | MIT OR Apache-2.0 | https://github.com/aclysma/profiling
+quote v1.0.47 | MIT OR Apache-2.0 | https://github.com/dtolnay/quote
+range-alloc v0.1.5 | MIT OR Apache-2.0 | https://github.com/gfx-rs/range-alloc
+raw-window-handle v0.6.2 | MIT OR Apache-2.0 OR Zlib | https://github.com/rust-windowing/raw-window-handle
+read-fonts v0.41.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations
+regex-automata v0.4.19 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex
+regex-syntax v0.8.12 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex
+renderdoc-sys v1.1.0 | MIT OR Apache-2.0 | https://github.com/ebkalderon/renderdoc-rs
+rtrb v0.4.1 | MIT OR Apache-2.0 | https://github.com/mgeier/rtrb
+rust-i18n v4.2.4 | MIT | https://github.com/longbridge/rust-i18n
+rust-i18n-macro v4.2.4 | MIT | https://github.com/longbridge/rust-i18n
+rust-i18n-support v4.2.4 | MIT | https://github.com/longbridge/rust-i18n
+rustc-hash v1.1.0 | Apache-2.0/MIT | https://github.com/rust-lang-nursery/rustc-hash
+rustc-hash v2.1.3 | Apache-2.0 OR MIT | https://github.com/rust-lang/rustc-hash
+rustversion v1.0.23 | MIT OR Apache-2.0 | https://github.com/dtolnay/rustversion
+same-file v1.0.6 | Unlicense/MIT | https://github.com/BurntSushi/same-file
+scopeguard v1.2.0 | MIT OR Apache-2.0 | https://github.com/bluss/scopeguard
+self_cell v1.3.0 | Apache-2.0 OR GPL-2.0-only | https://github.com/Voultapher/self_cell
+seq-macro v0.3.6 | MIT OR Apache-2.0 | https://github.com/dtolnay/seq-macro
+serde v1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde
+serde-saphyr v1.3.0 | MIT OR Apache-2.0 | https://github.com/bourumir-wyngs/serde-saphyr
+serde_core v1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde
+serde_derive v1.0.229 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde
+serde_json v1.0.154 | MIT OR Apache-2.0 | https://github.com/serde-rs/json
+serde_spanned v0.6.9 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+simdutf8 v0.1.5 | MIT OR Apache-2.0 | https://github.com/rusticstuff/simdutf8
+siphasher v1.0.4 | MIT OR Apache-2.0 | https://github.com/jedisct1/rust-siphash
+skrifa v0.44.0 | MIT OR Apache-2.0 | https://github.com/googlefonts/fontations
+smallvec v1.16.6 | MIT OR Apache-2.0 | https://github.com/smallvec/smallvec
+smol_str v0.2.2 | MIT OR Apache-2.0 | https://github.com/rust-analyzer/smol_str
+stable_deref_trait v1.2.1 | MIT OR Apache-2.0 | https://github.com/storyyeller/stable_deref_trait
+static_assertions v1.1.0 | MIT OR Apache-2.0 | https://github.com/nvzqz/static-assertions-rs
+syn v2.0.119 | MIT OR Apache-2.0 | https://github.com/dtolnay/syn
+syn v3.0.10 | MIT OR Apache-2.0 | https://github.com/dtolnay/syn
+sys-locale v0.3.2 | MIT OR Apache-2.0 | https://github.com/1Password/sys-locale
+thiserror v2.0.21 | MIT OR Apache-2.0 | https://github.com/dtolnay/thiserror
+thiserror-impl v2.0.21 | MIT OR Apache-2.0 | https://github.com/dtolnay/thiserror
+toml v0.8.23 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+toml_datetime v0.6.11 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+toml_edit v0.22.27 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+toml_write v0.1.2 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+tracing v0.1.44 | MIT | https://github.com/tokio-rs/tracing
+tracing-core v0.1.36 | MIT | https://github.com/tokio-rs/tracing
+triomphe v0.1.17 | MIT OR Apache-2.0 | https://github.com/Manishearth/triomphe
+type-map v0.5.1 | MIT/Apache-2.0 | https://github.com/kardeiz/type-map
+typenum v1.20.1 | MIT OR Apache-2.0 | https://github.com/paholg/typenum
+unicode-general-category v1.1.0 | Apache-2.0 | https://github.com/yeslogic/unicode-general-category
+unicode-ident v1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 | https://github.com/dtolnay/unicode-ident
+unicode-properties v0.1.5 | (MIT OR Apache-2.0) AND Unicode-3.0 | https://github.com/unicode-rs/unicode-properties
+unicode-segmentation v1.13.3 | MIT OR Apache-2.0 | https://github.com/unicode-rs/unicode-segmentation
+unicode-width v0.2.3 | MIT OR Apache-2.0 | https://github.com/unicode-rs/unicode-width
+uuid v1.29.3 | Apache-2.0 OR MIT | https://github.com/uuid-rs/uuid
+vello_common v0.2.0 | Apache-2.0 OR MIT | https://github.com/linebender/vello
+vello_cpu v0.2.0 | Apache-2.0 OR MIT | https://github.com/linebender/vello
+walkdir v2.5.1 | Unlicense/MIT | https://github.com/BurntSushi/walkdir
+web-time v1.1.0 | MIT OR Apache-2.0 | https://github.com/daxpedda/web-time
+wgpu v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+wgpu-core v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+wgpu-core-deps-windows-linux-android v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+wgpu-hal v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+wgpu-naga-bridge v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+wgpu-types v30.0.2 | MIT OR Apache-2.0 | https://github.com/gfx-rs/wgpu
+winapi-util v0.1.11 | Unlicense OR MIT | https://github.com/BurntSushi/winapi-util
+windows v0.62.2 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-collections v0.3.2 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-core v0.62.2 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-future v0.3.2 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-implement v0.60.2 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-interface v0.59.3 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-link v0.2.1 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-numerics v0.3.1 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-result v0.4.1 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-strings v0.5.1 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-sys v0.52.0 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-sys v0.61.2 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-targets v0.52.6 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows-threading v0.2.1 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows_x86_64_msvc v0.52.6 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+windows_aarch64_msvc v0.52.6 | MIT OR Apache-2.0 | https://github.com/microsoft/windows-rs
+winit v0.30.13 | Apache-2.0 | https://github.com/rust-windowing/winit
+winnow v0.7.15 | MIT | https://github.com/winnow-rs/winnow
+zerocopy v0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT | https://github.com/google/zerocopy
+zerocopy-derive v0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT | https://github.com/google/zerocopy
+zmij v1.0.23 | MIT | https://github.com/dtolnay/zmij
+
+Android version only
+--------------------
+The Android app also uses these crates:
+
+android_logger v0.15.1 | MIT OR Apache-2.0 | https://github.com/rust-mobile/android_logger-rs
+android_log-sys v0.3.2 | MIT OR Apache-2.0 | https://github.com/rust-mobile/android_log-sys-rs
+android_system_properties v0.1.6 | MIT OR Apache-2.0 | https://github.com/nical/android_system_properties
+android-activity v0.6.1 | MIT OR Apache-2.0 | https://github.com/rust-mobile/android-activity
+android-properties v0.2.2 | MIT | https://github.com/miklelappo/android-properties
+ash v0.38.0+1.3.281 | MIT OR Apache-2.0 | https://github.com/ash-rs/ash
+bytes v1.12.2 | MIT | https://github.com/tokio-rs/bytes
+cesu8 v1.1.0 | Apache-2.0/MIT | https://github.com/emk/cesu8-rs
+combine v4.6.9 | MIT | https://github.com/Marwes/combine
+dlib v0.5.3 | MIT | https://github.com/elinorbgr/dlib
+env_filter v0.1.4 | MIT OR Apache-2.0 | https://github.com/rust-cli/env_logger
+glow v0.17.0 | MIT OR Apache-2.0 OR Zlib | https://github.com/grovesNL/glow
+jni v0.21.1 | MIT/Apache-2.0 | https://github.com/jni-rs/jni-rs
+jni v0.22.4 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-rs
+jni-macros v0.22.4 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-rs
+jni-sys v0.3.1 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-sys
+jni-sys v0.4.1 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-sys
+jni-sys-macros v0.4.1 | MIT OR Apache-2.0 | https://github.com/jni-rs/jni-sys
+khronos-egl v6.0.0 | MIT/Apache-2.0 | https://github.com/timothee-haudebourg/khronos-egl
+libc v0.2.191 | MIT OR Apache-2.0 | https://github.com/rust-lang/libc
+ndk v0.9.0 | MIT OR Apache-2.0 | https://github.com/rust-mobile/ndk
+ndk-context v0.1.1 | MIT OR Apache-2.0 | https://github.com/rust-windowing/android-ndk-rs
+ndk-sys v0.6.0+11769913 | MIT OR Apache-2.0 | https://github.com/rust-mobile/ndk
+num_enum v0.7.6 | BSD-3-Clause OR MIT OR Apache-2.0 | https://github.com/illicitonion/num_enum
+num_enum_derive v0.7.6 | BSD-3-Clause OR MIT OR Apache-2.0 | https://github.com/illicitonion/num_enum
+num-derive v0.4.2 | MIT OR Apache-2.0 | https://github.com/rust-num/num-derive
+proc-macro-crate v3.5.0 | MIT OR Apache-2.0 | https://github.com/bkchr/proc-macro-crate
+regex v1.13.2 | MIT OR Apache-2.0 | https://github.com/rust-lang/regex
+simd_cesu8 v1.2.0 | Apache-2.0 OR MIT | https://github.com/seancroach/simd_cesu8
+spirv v0.4.0+sdk-1.4.341.0 | Apache-2.0 | https://github.com/gfx-rs/rspirv
+thiserror v1.0.69 | MIT OR Apache-2.0 | https://github.com/dtolnay/thiserror
+thiserror-impl v1.0.69 | MIT OR Apache-2.0 | https://github.com/dtolnay/thiserror
+toml_datetime v1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+toml_edit v0.25.21+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+toml_parser v1.1.7+spec-1.1.0 | MIT OR Apache-2.0 | https://github.com/toml-rs/toml
+wayland-sys v0.31.11 | MIT | https://github.com/smithay/wayland-rs
+winnow v1.0.5 | MIT | https://github.com/winnow-rs/winnow
+
+- spirv is licensed under Apache-2.0: https://www.apache.org/licenses/LICENSE-2.0
+</pre><pre>Loop Mixer - font licences
+==========================
+
+The fonts below are built into Loop Mixer. Their licences are reproduced in full.
+
+
+============================================================
+
+1. Barlow Semi Condensed (Medium, Bold)
+   Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+2. Noto Emoji (from egui&#x27;s default fonts)
+   Copyright 2013 Google LLC (https://github.com/googlefonts/noto-emoji)
+
+Both are licensed under the SIL Open Font License, Version 1.1:
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Reserved Font Name&quot; refers to any names specified as such after the
+copyright statement(s).
+
+&quot;Original Version&quot; refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+&quot;Author&quot; refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+============================================================
+
+3. Ubuntu Light (from egui&#x27;s default fonts)
+   Copyright 2010-2011 Canonical Ltd., licensed under the Ubuntu Font Licence 1.0:
+
+-------------------------------
+UBUNTU FONT LICENCE Version 1.0
+-------------------------------
+
+PREAMBLE
+This licence allows the licensed fonts to be used, studied, modified and
+redistributed freely. The fonts, including any derivative works, can be
+bundled, embedded, and redistributed provided the terms of this licence
+are met. The fonts and derivatives, however, cannot be released under
+any other licence. The requirement for fonts to remain under this
+licence does not require any document created using the fonts or their
+derivatives to be published under this licence, as long as the primary
+purpose of the document is not to be a vehicle for the distribution of
+the fonts.
+
+DEFINITIONS
+&quot;Font Software&quot; refers to the set of files released by the Copyright
+Holder(s) under this licence and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+&quot;Original Version&quot; refers to the collection of Font Software components
+as received under this licence.
+
+&quot;Modified Version&quot; refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to
+a new environment.
+
+&quot;Copyright Holder(s)&quot; refers to all individuals and companies who have a
+copyright ownership of the Font Software.
+
+&quot;Substantially Changed&quot; refers to Modified Versions which can be easily
+identified as dissimilar to the Font Software by users of the Font
+Software comparing the Original Version with the Modified Version.
+
+To &quot;Propagate&quot; a work means to do anything with it that, without
+permission, would make you directly or secondarily liable for
+infringement under applicable copyright law, except executing it on a
+computer or modifying a private copy. Propagation includes copying,
+distribution (with or without modification and with or without charging
+a redistribution fee), making available to the public, and in some
+countries other activities as well.
+
+PERMISSION &amp; CONDITIONS
+This licence does not grant any rights under trademark law and all such
+rights are reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of the Font Software, to propagate the Font Software, subject to
+the below conditions:
+
+1) Each copy of the Font Software must contain the above copyright
+notice and this licence. These can be included either as stand-alone
+text files, human-readable headers or in the appropriate machine-
+readable metadata fields within text or binary files as long as those
+fields can be easily viewed by the user.
+
+2) The font name complies with the following:
+(a) The Original Version must retain its name, unmodified.
+(b) Modified Versions which are Substantially Changed must be renamed to
+avoid use of the name of the Original Version or similar names entirely.
+(c) Modified Versions which are not Substantially Changed must be
+renamed to both (i) retain the name of the Original Version and (ii) add
+additional naming elements to distinguish the Modified Version from the
+Original Version. The name of such Modified Versions must be the name of
+the Original Version, with &quot;derivative X&quot; where X represents the name of
+the new work, appended to that name.
+
+3) The name(s) of the Copyright Holder(s) and any contributor to the
+Font Software shall not be used to promote, endorse or advertise any
+Modified Version, except (i) as required by this licence, (ii) to
+acknowledge the contribution(s) of the Copyright Holder(s) or (iii) with
+their explicit written permission.
+
+4) The Font Software, modified or unmodified, in part or in whole, must
+be distributed entirely under this licence, and must not be distributed
+under any other licence. The requirement for fonts to remain under this
+licence does not affect any document created using the Font Software,
+except any version of the Font Software extracted from a document
+created using the Font Software may only be distributed under this
+licence.
+
+TERMINATION
+This licence becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
+DEALINGS IN THE FONT SOFTWARE.
+
+============================================================
+
+4. Hack Regular (from egui&#x27;s default fonts)
+
+The work in the Hack project is Copyright 2018 Source Foundry Authors and licensed under the MIT License
+
+The work in the DejaVu project was committed to the public domain.
+
+Bitstream Vera Sans Mono Copyright 2003 Bitstream Inc. and licensed under the Bitstream Vera License with Reserved Font Names &quot;Bitstream&quot; and &quot;Vera&quot;
+MIT License
+
+Copyright (c) 2018 Source Foundry Authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+BITSTREAM VERA LICENSE
+
+Copyright (c) 2003 by Bitstream, Inc. All Rights Reserved. Bitstream Vera is a trademark of Bitstream, Inc.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the fonts accompanying this license (&quot;Fonts&quot;) and associated documentation files (the &quot;Font Software&quot;), to reproduce and distribute the Font Software, including without limitation the rights to use, copy, merge, publish, distribute, and/or sell copies of the Font Software, and to permit persons to whom the Font Software is furnished to do so, subject to the following conditions:
+
+The above copyright and trademark notices and this permission notice shall be included in all copies of one or more of the Font Software typefaces.
+
+The Font Software may be modified, altered, or added to, and in particular the designs of glyphs or characters in the Fonts may be modified and additional glyphs or characters may be added to the Fonts, only if the fonts are renamed to names not containing either the words &quot;Bitstream&quot; or the word &quot;Vera&quot;.
+
+This License becomes null and void to the extent applicable to Fonts or Font Software that has been modified and is distributed under the &quot;Bitstream Vera&quot; names.
+
+The Font Software may be sold as part of a larger software package but no copy of one or more of the Font Software typefaces may be sold by itself.
+
+THE FONT SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL BITSTREAM OR THE GNOME FOUNDATION BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Except as contained in this notice, the names of Gnome, the Gnome Foundation, and Bitstream Inc., shall not be used in advertising or otherwise to promote the sale, use or other dealings in this Font Software without prior written authorization from the Gnome Foundation or Bitstream Inc., respectively. For further information, contact: fonts at gnome dot org.
+
+============================================================
+
+5. emoji-icon-font and its egui-icons subset (from egui&#x27;s default fonts)
+
+egui-icons.ttf
+
+A subset of emoji-icon-font.ttf (https://github.com/jslegers/emoji-icon-font),
+containing only the five glyphs that egui exposes as `egui::special_emojis`:
+
+    U+E618  the Android logo
+    U+E61F  the Windows logo
+    U+E624  the GitHub logo
+    U+E625  the word `git`
+    U+F8FF  the Apple logo
+
+No platform font has these, so egui bundles them even when the rest of
+emoji-icon-font.ttf is left out (the `monochrome_emoji_fonts` feature).
+
+Regenerate with:
+
+    pip install fonttools
+    python3 -m fontTools.subset emoji-icon-font.ttf \
+        --unicodes=E618,E61F,E624,E625,F8FF \
+        --no-hinting --desubroutinize \
+        --output-file=egui-icons.ttf
+
+The license is that of emoji-icon-font.ttf: see emoji-icon-font-mit-license.txt.
+
+MIT License
+
+Copyright (c) 2014 John Slegers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+</pre><a class="back" href="../" data-keep>Loop Mixer</a></article></main>
+<footer><a href="../privacy/" data-keep id="f-privacy">Privacy</a><a href="../licenses/" data-keep id="f-licences">Licences</a><a href="https://github.com/namer-kimhyojin/loop-mixer/issues" id="f-support">Support</a><span>© 2026 Loop Mixer</span></footer>
+<script>
+const L=["en", "ko", "ja", "zh-Hans", "de", "fr", "es", "pt-BR"], NAMES={"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "de": "Deutsch", "fr": "Français", "es": "Español", "pt-BR": "Português (Brasil)"};
+function pick(){const q=new URLSearchParams(location.search).get('lang');if(L.includes(q))return q;
+ for(const n of navigator.languages||[navigator.language]){const s=(n||'').toLowerCase();
+  if(s.startsWith('zh'))return'zh-Hans';if(s.startsWith('pt'))return'pt-BR';const b=s.split('-')[0];const hit=L.find(x=>x.toLowerCase()===b);if(hit)return hit}
+ return'en'}
+function langLinks(lang){document.querySelectorAll('a[data-keep]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.href);
+ if(lang==='en')u.searchParams.delete('lang');else u.searchParams.set('lang',lang);a.href=u.pathname+u.search})}
+function setupSelect(apply){const sel=document.getElementById('lang');sel.innerHTML=L.map(l=>`<option value="${l}">${NAMES[l]}</option>`).join('');
+ const lang=pick();sel.value=lang;apply(lang);
+ sel.addEventListener('change',()=>{const u=new URL(location.href);if(sel.value==='en')u.searchParams.delete('lang');else u.searchParams.set('lang',sel.value);
+  history.replaceState(null,'',u);apply(sel.value)})}
+
+const U={"en": {"store": "Get it from Microsoft Store", "play": "Google Play", "soon": "Coming soon", "hint": "Press a pad to see it in the app", "privacy": "Privacy", "licences": "Licences", "support": "Support", "lang": "Language", "facts": ["One purchase. No ads, no accounts", "Works offline", "Windows (x64, ARM64). Android coming soon"]}, "ko": {"store": "Microsoft Store에서 받기", "play": "Google Play", "soon": "곧 출시", "hint": "패드를 누르면 앱 화면이 바뀌어요", "privacy": "개인정보 처리방침", "licences": "라이선스", "support": "문의", "lang": "언어", "facts": ["한 번 구매. 광고·계정 없음", "인터넷 없이 동작", "Windows(x64, ARM64). Android 곧 출시"]}, "ja": {"store": "Microsoft Store で入手", "play": "Google Play", "soon": "近日公開", "hint": "パッドを押すとアプリの画面が変わります", "privacy": "プライバシー", "licences": "ライセンス", "support": "サポート", "lang": "言語", "facts": ["買い切り。広告・アカウントなし", "オフラインで動作", "Windows（x64、ARM64）。Android は近日公開"]}, "zh-Hans": {"store": "从 Microsoft Store 获取", "play": "Google Play", "soon": "即将推出", "hint": "按下打击垫，查看应用里的画面", "privacy": "隐私政策", "licences": "许可证", "support": "支持", "lang": "语言", "facts": ["一次购买，无广告、无需账户", "离线可用", "Windows（x64、ARM64）。Android 即将推出"]}, "de": {"store": "Im Microsoft Store holen", "play": "Google Play", "soon": "Demnächst", "hint": "Drück ein Pad, um es in der App zu sehen", "privacy": "Datenschutz", "licences": "Lizenzen", "support": "Hilfe", "lang": "Sprache", "facts": ["Einmal kaufen. Keine Werbung, kein Konto", "Funktioniert offline", "Windows (x64, ARM64). Android demnächst"]}, "fr": {"store": "Obtenir sur le Microsoft Store", "play": "Google Play", "soon": "Bientôt", "hint": "Appuyez sur un pad pour le voir dans l'app", "privacy": "Confidentialité", "licences": "Licences", "support": "Aide", "lang": "Langue", "facts": ["Un seul achat. Ni pub, ni compte", "Fonctionne hors ligne", "Windows (x64, ARM64). Android bientôt"]}, "es": {"store": "Obtener en Microsoft Store", "play": "Google Play", "soon": "Próximamente", "hint": "Pulsa un pad para verlo en la app", "privacy": "Privacidad", "licences": "Licencias", "support": "Ayuda", "lang": "Idioma", "facts": ["Un solo pago. Sin anuncios ni cuentas", "Funciona sin conexión", "Windows (x64, ARM64). Android próximamente"]}, "pt-BR": {"store": "Baixar na Microsoft Store", "play": "Google Play", "soon": "Em breve", "hint": "Toque em um pad para vê-lo no app", "privacy": "Privacidade", "licences": "Licenças", "support": "Suporte", "lang": "Idioma", "facts": ["Uma compra. Sem anúncios nem contas", "Funciona offline", "Windows (x64, ARM64). Android em breve"]}};function apply(l){const u=U[l];document.getElementById('langlabel').textContent=u.lang;
+ document.getElementById('f-privacy').textContent=u.privacy;document.getElementById('f-licences').textContent=u.licences;document.getElementById('f-support').textContent=u.support;langLinks(l)}
+setupSelect(apply);
+</script>
+</body>
+</html>

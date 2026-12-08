@@ -3,24 +3,149 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Loop Mixer</title>
+<title>Loop Mixer - Tap-to-Make Music Toy</title>
+<meta name="description" content="Tap cells to build beats and record your own sounds. Make a song without music skills.">
+<meta name="theme-color" content="#07070B">
+<meta property="og:title" content="Loop Mixer">
+<meta property="og:description" content="Tap cells to build beats and record your own sounds. Make a song without music skills.">
+<meta property="og:image" content="https://namer-kimhyojin.github.io/loop-mixer/img/en_1.webp">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
-  body { margin: 0; background: #07070B; color: #EDEAF2; font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
-  h1 { font-size: 32px; margin: 0 0 8px; }
-  a { color: #FFB627; }
-  li { margin: 6px 0; }
+@font-face{font-family:"Barlow SC";src:url("fonts/BarlowSemiCondensed-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+@font-face{font-family:"Barlow SC";src:url("fonts/BarlowSemiCondensed-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{--black:#07070B;--unlit:#101017;--hi:#1A1A24;--line:#22222E;--text:#EDEAF2;--text2:#A3A0B4;--text3:#85829A;--hot:#FFF6E8;--amber:#FFB627;
+--font:"Barlow SC","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Yu Gothic","Hiragino Sans","Microsoft YaHei","PingFang SC",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html:lang(ja){--font:"Barlow SC","Yu Gothic UI","Yu Gothic","Hiragino Sans","Noto Sans JP","Meiryo",system-ui,sans-serif}
+html:lang(zh-Hans){--font:"Barlow SC","Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif}
+html:lang(ko){--font:"Barlow SC","Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif}
+html{background:var(--black);color:var(--text);font:500 18px/1.45 var(--font);-webkit-text-size-adjust:100%;scrollbar-color:var(--line) var(--black)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column}
+::selection{background:var(--amber);color:var(--black)}
+a{color:var(--text);text-decoration-color:var(--text3);text-underline-offset:.2em}
+a:hover{text-decoration-color:var(--amber)}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:4px}
+header,footer,main{width:100%;max-width:1360px;margin:0 auto;padding:0 28px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:22px}
+.mark{white-space:nowrap;display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;text-decoration:none;color:var(--text)}
+.mark svg{width:32px;height:32px}
+.lang{display:flex;align-items:center;gap:8px;color:var(--text3);font-size:16px}
+select{font:inherit;color:var(--text);background:var(--unlit);border:1px solid var(--line);border-radius:4px;padding:7px 10px}
+select:hover{background:var(--hi)}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:36px;padding-bottom:36px;color:var(--text3);font-size:16px;margin-top:auto}
+footer a{color:var(--text2)}
+
+main{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"head screen" "wall screen" "get screen";grid-template-rows:auto auto 1fr;column-gap:56px;align-items:start;padding-top:28px;padding-bottom:28px}
+.head{grid-area:head}.walls{grid-area:wall}.gets{grid-area:get}.screen{grid-area:screen}
+:lang(ko) body{word-break:keep-all}
+:lang(ja) body,:lang(zh-Hans) body{line-break:strict}
+:lang(ja) body{word-break:auto-phrase}
+h1{font-weight:700;font-size:clamp(34px,3.9vw,52px);line-height:1.08;margin:0 0 12px;letter-spacing:-.01em;text-wrap:balance;max-width:22ch}
+:lang(ja) h1,:lang(zh-Hans) h1,:lang(ko) h1{max-width:12em}
+.promise{font-size:19px;color:var(--text2);margin:0 0 24px;max-width:44ch;text-wrap:balance}
+.wall{display:grid;grid-template-columns:max-content 1fr 1fr;gap:10px}
+.row{display:contents}
+.rowname{display:flex;align-items:center;gap:8px;font-size:16px;color:var(--text3);padding-right:6px}
+.rowname i{width:10px;height:10px;border-radius:2px;background:var(--c);flex:none}
+.pad{font:inherit;font-size:17px;line-height:1.3;text-align:left;color:var(--text2);background-color:var(--unlit);border:1px solid var(--line);border-radius:4px;
+  min-height:82px;padding:11px 14px;cursor:pointer;display:flex;align-items:flex-end;
+  background-image:radial-gradient(rgba(255,255,255,.035) 1px,transparent 1.3px);background-size:6px 6px;
+  transition:background-color .12s ease-out,color .12s ease-out,box-shadow .2s cubic-bezier(.16,1,.3,1),transform .12s ease-out}
+.pad:hover{background-color:var(--hi);color:var(--text);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 70%,transparent)}
+.pad:active{transform:scale(.97)}
+.pad[aria-pressed=true]{background-image:radial-gradient(rgba(7,7,11,.16) 1px,transparent 1.3px);background-color:var(--c);border-color:var(--c);color:var(--black);font-weight:700;box-shadow:0 10px 34px -6px var(--spill)}
+.hint{color:var(--text3);font-size:16px;margin:12px 0 0}
+.get{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.buy{display:inline-flex;align-items:center;gap:12px;background:var(--amber);color:var(--black);font-weight:700;font-size:19px;text-decoration:none;
+  border-radius:4px;padding:14px 22px;box-shadow:0 10px 34px -8px rgba(255,182,39,.55);transition:box-shadow .2s ease-out,transform .12s ease-out}
+.buy:hover{box-shadow:0 14px 44px -6px rgba(255,182,39,.7)}
+.buy:active{transform:translateY(1px)}
+.buy svg{width:20px;height:20px;flex:none}
+.soon{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:4px;padding:13px 18px;color:var(--text3);font-size:17px}
+.soon b{color:var(--text2);font-weight:700}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin:22px 0 0;padding:0;list-style:none;color:var(--text3);font-size:16px}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:6px;height:6px;border-radius:1px;background:var(--text3)}
+.screen{margin:0;position:sticky;top:24px}
+.frame{position:relative;aspect-ratio:16/9;background:var(--unlit);border:1px solid var(--line);border-radius:4px;overflow:hidden;
+  box-shadow:0 20px 60px -20px var(--spill);transition:box-shadow .3s ease-out}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .18s ease-out}
+.frame img.out{opacity:0}
+figcaption{margin-top:16px}
+figcaption strong{display:block;color:var(--hot);font-weight:700;font-size:25px;line-height:1.2}
+figcaption span{display:block;color:var(--text2);margin-top:4px}
+@media (max-width:900px){
+  main{grid-template-columns:1fr;grid-template-areas:"head" "screen" "wall" "get";grid-template-rows:auto;row-gap:12px;padding-top:0}
+  .promise{margin-bottom:0}.get{margin-top:0}
+  .screen{position:static}
+  .pad{min-height:76px;font-size:16px}
+}
+@media (max-width:480px){
+  header,footer,main{padding-left:16px;padding-right:16px}
+  header{padding-top:14px;padding-bottom:10px}
+  h1{font-size:25px;margin-bottom:4px;max-width:none}
+  .promise{font-size:16px}
+  figcaption{margin-top:6px}figcaption strong{font-size:16px}
+  .wall{gap:8px}
+  .rowname{font-size:14px;gap:6px;padding-right:0}.rowname i{width:8px;height:8px}
+  #langlabel{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .pad{min-height:50px;font-size:13.5px;line-height:1.2;padding:6px 9px}
+  .hint{display:none}
+  .buy{padding:13px 18px;font-size:18px}
+  .soon{padding:12px 14px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
+<header><a class="mark" href="" data-keep><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="21" width="26" height="7" rx="2" fill="#FF5A36"/><rect x="6" y="14" width="20" height="6" rx="2" fill="#19D3C5"/><rect x="9" y="8" width="14" height="5" rx="2" fill="#9B6BFF"/><rect x="12" y="3" width="8" height="4" rx="1" fill="#FFB627"/></svg><span>Loop Mixer</span></a>
+<label class="lang"><span id="langlabel">Language</span><select id="lang" aria-labelledby="langlabel"></select></label></header>
 <main>
-  <h1>Loop Mixer</h1>
-  <p>A music toy for Windows. Press pads on your keyboard, mouse or touch screen to stack melody, chords, bass and drums into a track. Works fully offline.</p>
-  <ul>
-    <li><a href="https://apps.microsoft.com/detail/9NJWJKKV7HK5">Microsoft Store</a></li>
-    <li><a href="privacy/">Privacy policy</a></li>
-    <li><a href="https://github.com/namer-kimhyojin/loop-mixer/issues">Support</a></li>
-  </ul>
+<div class="head"><h1 id="h1">Make a song from your own sounds</h1>
+<p class="promise" id="promise">Tap cells to build beats and record your own sounds. Make a song without music skills.</p></div>
+<div class="walls"><div class="wall" role="group" aria-label="Features"><div class="row" style="--c:#FF5A36;--spill:rgba(255,90,54,.5)"><div class="rowname"><i></i><span data-row="0">Make</span></div><button class="pad" type="button" data-f="0" data-s="0" aria-pressed="true" aria-controls="screen">Tap cells to make beats, bass, chords and melody</button><button class="pad" type="button" data-f="3" data-s="0" aria-pressed="false" aria-controls="screen">Turn a mouth beat into a drum pattern</button></div><div class="row" style="--c:#19D3C5;--spill:rgba(25,211,197,.5)"><div class="rowname"><i></i><span data-row="1">My sound</span></div><button class="pad" type="button" data-f="2" data-s="2" aria-pressed="false" aria-controls="screen">Record any sound and play it as an instrument on pads and keys</button><button class="pad" type="button" data-f="1" data-s="2" aria-pressed="false" aria-controls="screen">Record pad, key or keyboard playing in time</button></div><div class="row" style="--c:#9B6BFF;--spill:rgba(155,107,255,.5)"><div class="rowname"><i></i><span data-row="2">Instruments</span></div><button class="pad" type="button" data-f="6" data-s="5" aria-pressed="false" aria-controls="screen">14 instruments, from a recorded grand piano to marimba, brass and choir</button><button class="pad" type="button" data-f="4" data-s="3" aria-pressed="false" aria-controls="screen">12 sound sets, parts A⁠–⁠D, up to 4 bars</button></div><div class="row" style="--c:#FFB627;--spill:rgba(255,182,39,.5)"><div class="rowname"><i></i><span data-row="3">Keep</span></div><button class="pad" type="button" data-f="5" data-s="4" aria-pressed="false" aria-controls="screen">Save as M4A, FLAC or WAV, and share the song source</button><button class="pad" type="button" data-f="7" data-s="1" aria-pressed="false" aria-controls="screen">Fully offline. No account, no ads, no in-app purchases</button></div></div>
+<p class="hint" id="hint">Press a pad to see it in the app</p></div>
+<div class="gets"><div class="get"><a class="buy" id="buy" href="https://apps.microsoft.com/detail/9NJWJKKV7HK5"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="1" width="8.5" height="8.5" fill="currentColor"/><rect x="1" y="10.5" width="8.5" height="8.5" fill="currentColor"/><rect x="10.5" y="10.5" width="8.5" height="8.5" fill="currentColor"/></svg><span>Get it from Microsoft Store</span></a>
+<span class="soon"><b>Google Play</b><span id="soon">Coming soon</span></span></div>
+<ul class="facts" id="facts"><li>One purchase. No ads, no accounts</li><li>Works offline</li><li>Windows (x64, ARM64). Android coming soon</li></ul></div>
+<figure class="screen" id="screen" style="--spill:rgba(255,90,54,.5)">
+<div class="frame"><img id="shot" src="img/en_1.webp" width="1600" height="900" alt="Tap cells to make your own beat"></div>
+<figcaption><strong id="cap">Tap cells to make your own beat</strong></figcaption>
+</figure>
 </main>
+<footer><a href="privacy/" data-keep id="f-privacy">Privacy</a><a href="licenses/" data-keep id="f-licences">Licences</a><a href="https://github.com/namer-kimhyojin/loop-mixer/issues" id="f-support">Support</a><span>© 2026 Loop Mixer</span></footer>
+<script>
+const L=["en", "ko", "ja", "zh-Hans", "de", "fr", "es", "pt-BR"], NAMES={"en": "English", "ko": "한국어", "ja": "日本語", "zh-Hans": "简体中文", "de": "Deutsch", "fr": "Français", "es": "Español", "pt-BR": "Português (Brasil)"};
+function pick(){const q=new URLSearchParams(location.search).get('lang');if(L.includes(q))return q;
+ for(const n of navigator.languages||[navigator.language]){const s=(n||'').toLowerCase();
+  if(s.startsWith('zh'))return'zh-Hans';if(s.startsWith('pt'))return'pt-BR';const b=s.split('-')[0];const hit=L.find(x=>x.toLowerCase()===b);if(hit)return hit}
+ return'en'}
+function langLinks(lang){document.querySelectorAll('a[data-keep]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.href);
+ if(lang==='en')u.searchParams.delete('lang');else u.searchParams.set('lang',lang);a.href=u.pathname+u.search})}
+function setupSelect(apply){const sel=document.getElementById('lang');sel.innerHTML=L.map(l=>`<option value="${l}">${NAMES[l]}</option>`).join('');
+ const lang=pick();sel.value=lang;apply(lang);
+ sel.addEventListener('change',()=>{const u=new URL(location.href);if(sel.value==='en')u.searchParams.delete('lang');else u.searchParams.set('lang',sel.value);
+  history.replaceState(null,'',u);apply(sel.value)})}
+
+const D={"en": {"title": "Loop Mixer - Tap-to-Make Music Toy", "short": "Tap cells to build beats and record your own sounds. Make a song without music skills.", "feats": ["Tap cells to make beats, bass, chords and melody", "Record pad, key or keyboard playing in time", "Record any sound and play it as an instrument on pads and keys", "Turn a mouth beat into a drum pattern", "12 sound sets, parts A⁠–⁠D, up to 4 bars", "Save as M4A, FLAC or WAV, and share the song source", "14 instruments, from a recorded grand piano to marimba, brass and choir", "Fully offline. No account, no ads, no in-app purchases"], "caps": ["Tap cells to make your own beat", "Melodies that fit, whatever you tap", "Play the pads and record onto the grid", "Pick sounds from 12 sound sets", "Save your finished song and share it"], "padcap": {"2": "Your own sound becomes an instrument", "6": "Pick from 14 instruments"}, "rows": ["Make", "My sound", "Instruments", "Keep"], "headline": "Make a song from your own sounds", "store": "Get it from Microsoft Store", "play": "Google Play", "soon": "Coming soon", "hint": "Press a pad to see it in the app", "privacy": "Privacy", "licences": "Licences", "support": "Support", "lang": "Language", "facts": ["One purchase. No ads, no accounts", "Works offline", "Windows (x64, ARM64). Android coming soon"]}, "ko": {"title": "Loop Mixer - 누구나 만드는 루프 믹서", "short": "칸을 눌러 비트를 찍고, 내 소리를 녹음해 노래를 만드세요. 음악을 몰라도 쉬워요.", "feats": ["칸을 눌러 만드는 비트, 베이스, 화음, 멜로디", "패드·건반·키보드 연주를 박자에 맞춰 녹음", "어떤 소리든 녹음해 패드와 건반으로 악기처럼 연주", "입으로 내는 비트를 드럼 칸으로 변환", "소리묶음 12종, 파트 A⁠–⁠D, 최대 4마디", "M4A·FLAC·WAV로 저장, 곡 소스 공유", "그랜드 피아노부터 마림바·합창까지 악기 14종", "완전 오프라인. 계정, 광고, 인앱 결제 없음"], "caps": ["칸을 눌러 나만의 비트를 만드세요", "어떻게 눌러도 어울리는 멜로디", "패드로 연주하면 칸에 녹음돼요", "소리묶음 12종에서 소리를 골라 보세요", "완성한 곡을 파일로 저장하고 공유하세요"], "padcap": {"2": "내 소리가 악기가 돼요", "6": "악기 14종에서 골라 보세요"}, "rows": ["만들기", "내 소리", "악기", "간직"], "headline": "내 소리로 만드는 내 노래", "store": "Microsoft Store에서 받기", "play": "Google Play", "soon": "곧 출시", "hint": "패드를 누르면 앱 화면이 바뀌어요", "privacy": "개인정보 처리방침", "licences": "라이선스", "support": "문의", "lang": "언어", "facts": ["한 번 구매. 광고·계정 없음", "인터넷 없이 동작", "Windows(x64, ARM64). Android 곧 출시"]}, "ja": {"title": "Loop Mixer - 誰でも作れるループミキサー", "short": "マスを押してビートを作り、自分の音も録音。音楽の知識がなくても曲が作れます。", "feats": ["マスを押してビート、ベース、コード、メロディを作成", "パッド・鍵盤・キーボードの演奏をリズムに合わせて録音", "どんな音も録音して、パッドや鍵盤で楽器のように演奏", "口で刻んだビートをドラムパターンに変換", "音セット12種、パートA⁠～⁠D、最大4小節", "M4A・FLAC・WAVで保存、曲のソースを共有", "録音したグランドピアノからマリンバ、ブラス、合唱まで楽器14種", "完全オフライン。アカウント、広告、アプリ内課金なし"], "caps": ["マスを押して自分だけのビートを作ろう", "どこを押してもなじむメロディ", "パッドで演奏してマスに録音", "12種の音セットから音を選ぶ", "完成した曲を保存して共有"], "padcap": {"2": "自分の音が楽器になる", "6": "14種の楽器から選べます"}, "rows": ["作る", "自分の音", "楽器", "残す"], "headline": "自分の音で、自分の曲を", "store": "Microsoft Store で入手", "play": "Google Play", "soon": "近日公開", "hint": "パッドを押すとアプリの画面が変わります", "privacy": "プライバシー", "licences": "ライセンス", "support": "サポート", "lang": "言語", "facts": ["買い切り。広告・アカウントなし", "オフラインで動作", "Windows（x64、ARM64）。Android は近日公開"]}, "zh-Hans": {"title": "Loop Mixer - 人人都能玩的循环混音器", "short": "点格子编节拍，录下自己的声音。不懂音乐也能做出一首歌。", "feats": ["点格子创作节拍、贝斯、和弦和旋律", "打击垫、琴键或键盘演奏按节拍录入", "录下任何声音，用打击垫和琴键当乐器演奏", "把嘴打的节拍变成鼓点", "12 套音色，A⁠–⁠D 段落，最多 4 小节", "保存为 M4A、FLAC、WAV，分享歌曲源文件", "14 种乐器：从实录三角钢琴到马林巴、铜管和合唱", "完全离线。无账号、无广告、无应用内购买"], "caps": ["点格子做出你自己的节拍", "怎么点都和谐的旋律", "用打击垫演奏并录进格子", "从 12 套音色中挑选声音", "保存并分享完成的歌曲"], "padcap": {"2": "你的声音变成乐器", "6": "从 14 种乐器中挑选"}, "rows": ["制作", "我的声音", "乐器", "保留"], "headline": "用你自己的声音做一首歌", "store": "从 Microsoft Store 获取", "play": "Google Play", "soon": "即将推出", "hint": "按下打击垫，查看应用里的画面", "privacy": "隐私政策", "licences": "许可证", "support": "支持", "lang": "语言", "facts": ["一次购买，无广告、无需账户", "离线可用", "Windows（x64、ARM64）。Android 即将推出"]}, "de": {"title": "Loop Mixer - Das Musik-Spielzeug zum Mitmachen", "short": "Felder antippen, Beats bauen, eigene Klänge aufnehmen. Songs machen ohne Musikkenntnisse.", "feats": ["Beat, Bass, Akkorde und Melodie per Feld setzen", "Spiel auf Pads, Tasten oder Tastatur im Takt aufnehmen", "Jeden Klang aufnehmen und auf Pads und Tasten als Instrument spielen", "Beatboxen in ein Schlagzeugmuster verwandeln", "12 Klangsets, Teile A⁠–⁠D, bis zu 4 Takte", "Als M4A, FLAC oder WAV speichern, Projekt teilen", "14 Instrumente, vom aufgenommenen Flügel bis Marimba, Blechbläser und Chor", "Komplett offline. Kein Konto, keine Werbung, keine In-App-Käufe"], "caps": ["Felder antippen und deinen Beat bauen", "Melodien, die immer passen", "Auf den Pads spielen und ins Raster aufnehmen", "Klänge aus 12 Klangsets wählen", "Fertigen Song speichern und teilen"], "padcap": {"2": "Dein Klang wird zum Instrument", "6": "Wähle aus 14 Instrumenten"}, "rows": ["Bauen", "Mein Klang", "Instrumente", "Behalten"], "headline": "Dein Song aus deinen eigenen Klängen", "store": "Im Microsoft Store holen", "play": "Google Play", "soon": "Demnächst", "hint": "Drück ein Pad, um es in der App zu sehen", "privacy": "Datenschutz", "licences": "Lizenzen", "support": "Hilfe", "lang": "Sprache", "facts": ["Einmal kaufen. Keine Werbung, kein Konto", "Funktioniert offline", "Windows (x64, ARM64). Android demnächst"]}, "fr": {"title": "Loop Mixer - Le jouet musical pour tous", "short": "Touchez les cases, créez des rythmes, enregistrez vos sons. Sans aucune notion de musique.", "feats": ["Rythme, basse, accords et mélodie case par case", "Enregistrez en rythme votre jeu sur pads, touches ou clavier", "Enregistrez n'importe quel son et jouez-le comme un instrument sur les pads et le clavier", "Le beatbox devient un motif de batterie", "12 sets de sons, parties A⁠–⁠D, jusqu'à 4 mesures", "Export M4A, FLAC ou WAV et partage du fichier source", "14 instruments, d'un vrai piano à queue enregistré au marimba, aux cuivres et au chœur", "Hors ligne. Sans compte, sans publicité, sans achats intégrés"], "caps": ["Touchez les cases pour créer votre rythme", "Des mélodies qui s'accordent toujours", "Jouez sur les pads et enregistrez dans la grille", "Choisissez parmi 12 sets de sons", "Enregistrez et partagez votre morceau"], "padcap": {"2": "Votre son devient un instrument", "6": "Choisissez parmi 14 instruments"}, "rows": ["Créer", "Mon son", "Instruments", "Garder"], "headline": "Votre chanson, avec vos propres sons", "store": "Obtenir sur le Microsoft Store", "play": "Google Play", "soon": "Bientôt", "hint": "Appuyez sur un pad pour le voir dans l'app", "privacy": "Confidentialité", "licences": "Licences", "support": "Aide", "lang": "Langue", "facts": ["Un seul achat. Ni pub, ni compte", "Fonctionne hors ligne", "Windows (x64, ARM64). Android bientôt"]}, "es": {"title": "Loop Mixer - El juguete musical para todos", "short": "Toca casillas, crea ritmos y graba tus sonidos. Haz una canción sin saber música.", "feats": ["Ritmo, bajo, acordes y melodía casilla a casilla", "Graba a tempo lo que tocas en pads, teclas o teclado", "Graba cualquier sonido y tócalo como instrumento en pads y teclas", "Convierte el beatbox en un patrón de batería", "12 juegos de sonidos, partes A⁠–⁠D, hasta 4 compases", "Guarda en M4A, FLAC o WAV y comparte el proyecto", "14 instrumentos, desde un piano de cola grabado hasta marimba, metales y coro", "Sin conexión. Sin cuenta, sin anuncios, sin compras"], "caps": ["Toca casillas y crea tu propio ritmo", "Melodías que siempre encajan", "Toca los pads y graba en la cuadrícula", "Elige entre 12 juegos de sonidos", "Guarda y comparte tu canción"], "padcap": {"2": "Tu sonido se convierte en instrumento", "6": "Elige entre 14 instrumentos"}, "rows": ["Crear", "Mi sonido", "Instrumentos", "Conservar"], "headline": "Tu canción, con tus propios sonidos", "store": "Obtener en Microsoft Store", "play": "Google Play", "soon": "Próximamente", "hint": "Pulsa un pad para verlo en la app", "privacy": "Privacidad", "licences": "Licencias", "support": "Ayuda", "lang": "Idioma", "facts": ["Un solo pago. Sin anuncios ni cuentas", "Funciona sin conexión", "Windows (x64, ARM64). Android próximamente"]}, "pt-BR": {"title": "Loop Mixer - O brinquedo musical para todos", "short": "Toque nos quadros, crie batidas e grave seus sons. Faça uma música sem saber música.", "feats": ["Batida, baixo, acordes e melodia quadro a quadro", "Grave no tempo o que tocar em pads, teclas ou teclado", "Grave qualquer som e toque como instrumento nos pads e teclas", "Transforme beatbox em um padrão de bateria", "12 conjuntos de sons, partes A⁠–⁠D, até 4 compassos", "Salve em M4A, FLAC ou WAV e compartilhe o projeto", "14 instrumentos, de um piano de cauda gravado a marimba, metais e coral", "Totalmente offline. Sem conta, sem anúncios, sem compras"], "caps": ["Toque nos quadros e crie sua batida", "Melodias que sempre combinam", "Toque nos pads e grave na grade", "Escolha sons em 12 conjuntos", "Salve e compartilhe sua música"], "padcap": {"2": "Seu som vira instrumento", "6": "Escolha entre 14 instrumentos"}, "rows": ["Criar", "Meu som", "Instrumentos", "Guardar"], "headline": "Sua música com os seus próprios sons", "store": "Baixar na Microsoft Store", "play": "Google Play", "soon": "Em breve", "hint": "Toque em um pad para vê-lo no app", "privacy": "Privacidade", "licences": "Licenças", "support": "Suporte", "lang": "Idioma", "facts": ["Uma compra. Sem anúncios nem contas", "Funciona offline", "Windows (x64, ARM64). Android em breve"]}};let lang='en',cur=0;
+const $=id=>document.getElementById(id);
+function show(btn){document.querySelectorAll('.pad').forEach(p=>p.setAttribute('aria-pressed',String(p===btn)));
+ const f=+btn.dataset.f,s=+btn.dataset.s,d=D[lang];cur=f;
+ const row=btn.closest('.row');$('screen').style.setProperty('--spill',row.style.getPropertyValue('--spill'));
+ $('cap').textContent=d.padcap[f]||d.caps[s];
+ const img=$('shot'),src=`img/${lang}_${s+1}.webp`;img.alt=d.padcap[f]||d.caps[s];
+ if(img.getAttribute('src')!==src){img.classList.add('out');const n=new Image();n.src=src;
+  n.decode().catch(()=>{}).then(()=>{img.src=src;img.classList.remove('out')})}}
+function apply(l){lang=l;const d=D[l];document.documentElement.lang=l;document.title=d.title;
+ $('promise').textContent=d.short;$('h1').textContent=d.headline;$('hint').textContent=d.hint;$('buy').lastElementChild.textContent=d.store;$('soon').textContent=d.soon;
+ $('langlabel').textContent=d.lang;$('facts').replaceChildren(...d.facts.map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+ document.querySelectorAll('.pad').forEach(p=>p.textContent=d.feats[+p.dataset.f]);
+ document.querySelectorAll('[data-row]').forEach(r=>r.textContent=d.rows[+r.dataset.row]);
+ $('f-privacy').textContent=d.privacy;$('f-licences').textContent=d.licences;$('f-support').textContent=d.support;
+ langLinks(l);show(document.querySelector(`.pad[data-f="${cur}"]`));
+ for(let i=1;i<=6;i++){const p=new Image();p.src=`img/${l}_${i}.webp`}}
+document.querySelectorAll('.pad').forEach(p=>p.addEventListener('click',()=>show(p)));
+setupSelect(apply);
+</script>
 </body>
 </html>
